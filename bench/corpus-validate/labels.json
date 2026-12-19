@@ -1,0 +1,1773 @@
+{
+ "repos": [
+  "/home/sandbox/src/starlette"
+ ],
+ "seed": 53,
+ "clean": 120,
+ "defective": 73,
+ "items": [
+  {
+   "name": "clean-004250a3f2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Inline `OpenTelemetryResponder` and document middleware parameters (#3522)",
+   "churn": 166,
+   "files": 1
+  },
+  {
+   "name": "clean-ff5b4df55a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Close `Request.stream()` generators with `aclosing` (#3628)",
+   "churn": 81,
+   "files": 4
+  },
+  {
+   "name": "clean-0fad45dd4c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Reject colon paths in StaticFiles on Windows (#3832)",
+   "churn": 14,
+   "files": 2
+  },
+  {
+   "name": "clean-6c759c2bca",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add multipart parsing benchmarks (#3450)",
+   "churn": 261,
+   "files": 5
+  },
+  {
+   "name": "clean-ba8c365e85",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Sort methods in Route 405 Allow header (#3826)",
+   "churn": 12,
+   "files": 2
+  },
+  {
+   "name": "clean-9b403a0c33",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add `URL.append_query_params()` (#3544)",
+   "churn": 55,
+   "files": 3
+  },
+  {
+   "name": "clean-a021cf82f5",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Anchor compiled route regexes with \\Z instead of $ (#3830)",
+   "churn": 19,
+   "files": 2
+  },
+  {
+   "name": "clean-0fcaff1d1e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Accept collections in CORS configuration annotations (#3518)",
+   "churn": 10,
+   "files": 1
+  },
+  {
+   "name": "clean-2686f64a1f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Drop support for AnyIO 3 (#3512)",
+   "churn": 31,
+   "files": 5
+  },
+  {
+   "name": "clean-03f12b7fcf",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Allow HTTPException to use non-standard status codes (#3545)",
+   "churn": 18,
+   "files": 3
+  },
+  {
+   "name": "clean-4fe55eb264",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Preserve `FileResponse` status for range requests (#3568)",
+   "churn": 24,
+   "files": 2
+  },
+  {
+   "name": "clean-c41236c038",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.5.1 (#3432)",
+   "churn": 9,
+   "files": 2
+  },
+  {
+   "name": "clean-a579222b16",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Include `HEAD` in the `Allow` header of `HTTPEndpoint` 405 responses (#3585)",
+   "churn": 24,
+   "files": 3
+  },
+  {
+   "name": "clean-3ebcaf38fb",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Run background tasks after the response is sent in `BaseHTTPMiddleware` (#3476)",
+   "churn": 55,
+   "files": 2
+  },
+  {
+   "name": "clean-38f8999a22",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add `max_body_size` to `Starlette` and route classes (#3431)",
+   "churn": 628,
+   "files": 9
+  },
+  {
+   "name": "clean-78ae82cad4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Reject inverted single-byte Range like bytes=5-4 (#3389)",
+   "churn": 15,
+   "files": 2
+  },
+  {
+   "name": "clean-7cb2f09c18",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Mark sessions as accessed when popping existing keys (#3186)",
+   "churn": 5,
+   "files": 2
+  },
+  {
+   "name": "clean-afa58b6ad7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add request body benchmarks (#3449)",
+   "churn": 151,
+   "files": 3
+  },
+  {
+   "name": "clean-c9176b57af",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Vary CORS preflight responses by their request inputs (#3517)",
+   "churn": 38,
+   "files": 2
+  },
+  {
+   "name": "clean-08f29c9b08",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add GZipMiddleware bypass benchmarks (#3406)",
+   "churn": 100,
+   "files": 2
+  },
+  {
+   "name": "clean-4f250d6b81",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.6.0 (#3434)",
+   "churn": 9,
+   "files": 2
+  },
+  {
+   "name": "clean-e4bd598154",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add support for the QUERY HTTP method (#3489)",
+   "churn": 116,
+   "files": 8
+  },
+  {
+   "name": "clean-4a18cd4a08",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Adjust testclient typing and warnings (#3322)",
+   "churn": 15,
+   "files": 1
+  },
+  {
+   "name": "clean-7b2948fe7b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.8.0 (#3660)",
+   "churn": 29,
+   "files": 2
+  },
+  {
+   "name": "clean-f04b676e07",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Support `partitioned` in `Response.delete_cookie` (#3376)",
+   "churn": 39,
+   "files": 3
+  },
+  {
+   "name": "clean-a85a5c36d7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Substitute URL path parameters in a single pass (#3725)",
+   "churn": 29,
+   "files": 2
+  },
+  {
+   "name": "clean-25b8e179d8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Enforce `FormParser` limits in parser callbacks (#3331)",
+   "churn": 50,
+   "files": 2
+  },
+  {
+   "name": "clean-9eea41ad3c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Expose `http.response.debug` info via response extensions (#3130)",
+   "churn": 102,
+   "files": 3
+  },
+  {
+   "name": "clean-49e22755cd",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Reject malformed Host authorities consistently (#3472)",
+   "churn": 218,
+   "files": 9
+  },
+  {
+   "name": "clean-99b7cc62e0",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add `exclude_content_types` parameter to `GZipMiddleware` (#3418)",
+   "churn": 122,
+   "files": 3
+  },
+  {
+   "name": "clean-e7a0b007b6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Replace RuntimeError with WebSocketDisconnected (#2767)",
+   "churn": 28,
+   "files": 2
+  },
+  {
+   "name": "clean-b2e8750b4a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Bracket IPv6 hostnames in `URL.replace()` (#3617)",
+   "churn": 15,
+   "files": 2
+  },
+  {
+   "name": "clean-d9ed5b0f98",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Track session mutations from popitem() and |= (#3436)",
+   "churn": 57,
+   "files": 2
+  },
+  {
+   "name": "clean-9774b08ef4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Stop multipart range responses on unexpected EOF (#3583)",
+   "churn": 23,
+   "files": 2
+  },
+  {
+   "name": "clean-438cbeda1a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Strip `root_path` from `PATH_INFO` only at a segment boundary in `WSGIMiddleware` (#3718)",
+   "churn": 24,
+   "files": 2
+  },
+  {
+   "name": "clean-c67ca4eeef",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add HTTP 103 Early Hints support (#3435)",
+   "churn": 249,
+   "files": 10
+  },
+  {
+   "name": "clean-5567e274c8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Run ASGI benchmarks on a real event loop (#3412)",
+   "churn": 33,
+   "files": 1
+  },
+  {
+   "name": "clean-6b8b6126b8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Finalize URL-encoded form parsing at stream exhaustion (#3599)",
+   "churn": 17,
+   "files": 2
+  },
+  {
+   "name": "clean-bc833498bb",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Handle standalone If-None-Match wildcards in StaticFiles (#3201)",
+   "churn": 41,
+   "files": 2
+  },
+  {
+   "name": "clean-5f8610c386",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.3.0 (#3327)",
+   "churn": 19,
+   "files": 2
+  },
+  {
+   "name": "clean-61123a5c76",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Check NaN and infinity before sign in `FloatConvertor.to_string` (#3716)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-6beaa2e39d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Preserve response trailers through GZipMiddleware (#3565)",
+   "churn": 61,
+   "files": 3
+  },
+  {
+   "name": "clean-152cef4771",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Default `thread_minimum_size` in `GZipResponder` (#3415)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-96d5023c55",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Emit `Max-Age=0` on session cookie when `max_age=0` (#3651)",
+   "churn": 13,
+   "files": 2
+  },
+  {
+   "name": "clean-8aa828ceaf",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.10.0 (#3728)",
+   "churn": 25,
+   "files": 2
+  },
+  {
+   "name": "clean-7a114ffbad",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Stabilize CodSpeed benchmark state (#3462)",
+   "churn": 22,
+   "files": 3
+  },
+  {
+   "name": "clean-0f08970e5c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Include `functools.partial` endpoints in the generated schema (#3736)",
+   "churn": 40,
+   "files": 2
+  },
+  {
+   "name": "clean-750dc33efe",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Preserve all `Vary` headers in `MutableHeaders.add_vary_header` (#3675)",
+   "churn": 22,
+   "files": 2
+  },
+  {
+   "name": "clean-dc20b216f0",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Ignore `Range` on non-GET/HEAD requests in `FileResponse` (#3679)",
+   "churn": 9,
+   "files": 2
+  },
+  {
+   "name": "clean-723de8254c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Remove redundant TestClient HTTP method overrides (#3488)",
+   "churn": 185,
+   "files": 1
+  },
+  {
+   "name": "clean-b973efd615",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Build URL-encoded form fields in parser callbacks (#3724)",
+   "churn": 72,
+   "files": 2
+  },
+  {
+   "name": "clean-07cb508ca8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.5.0 (#3427)",
+   "churn": 17,
+   "files": 2
+  },
+  {
+   "name": "clean-1a01a023dc",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Clear exc.__traceback__ after handled exceptions to prevent memory leak (#3205)",
+   "churn": 15,
+   "files": 2
+  },
+  {
+   "name": "clean-91f889c061",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add JSON handling benchmarks (#3453)",
+   "churn": 173,
+   "files": 3
+  },
+  {
+   "name": "clean-167b5850e8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Build `request.url` from structured components (#3326)",
+   "churn": 51,
+   "files": 2
+  },
+  {
+   "name": "clean-b7901fb908",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use byte length for typed `memoryview` response bodies (#3622)",
+   "churn": 20,
+   "files": 2
+  },
+  {
+   "name": "clean-6ad24bb780",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Support IPv6 hosts in `TrustedHostMiddleware` (#3471)",
+   "churn": 106,
+   "files": 7
+  },
+  {
+   "name": "clean-5c88a27a1b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add GZipMiddleware benchmarks (#3404)",
+   "churn": 227,
+   "files": 6
+  },
+  {
+   "name": "clean-04d7869c1e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add `excluded_urls` to `OpenTelemetryMiddleware` (#3463)",
+   "churn": 177,
+   "files": 3
+  },
+  {
+   "name": "clean-9c594b56e8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add OpenTelemetry middleware (#3438)",
+   "churn": 661,
+   "files": 8
+  },
+  {
+   "name": "clean-85c3b7434f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Ignore Range when If-Range contains a weak ETag (#3567)",
+   "churn": 17,
+   "files": 2
+  },
+  {
+   "name": "clean-1f08daf162",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Mark OpenTelemetryMiddleware as experimental (#3574)",
+   "churn": 7,
+   "files": 2
+  },
+  {
+   "name": "clean-5dc0b76d0b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Stat opened file descriptor in FileResponse (#3829)",
+   "churn": 284,
+   "files": 2
+  },
+  {
+   "name": "clean-3bc0e6190d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use byte length for typed `memoryview` streaming chunks (#3772)",
+   "churn": 38,
+   "files": 2
+  },
+  {
+   "name": "clean-fc23aa1bca",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Compare `Match` members by identity in `Router.app` (#3665)",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-39fd0ffac2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Return 400 for invalid multipart parser input (#3492)",
+   "churn": 61,
+   "files": 2
+  },
+  {
+   "name": "clean-9c500db197",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Limit `FileResponse` to 100 ranges (#3430)",
+   "churn": 25,
+   "files": 2
+  },
+  {
+   "name": "clean-45fb3909e2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add routing benchmarks (#3425)",
+   "churn": 125,
+   "files": 3
+  },
+  {
+   "name": "clean-37309255b4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use `removeprefix` to strip weak ETag indicator in `is_not_modified` (#3193)",
+   "churn": 5,
+   "files": 2
+  },
+  {
+   "name": "clean-8feafc6408",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add provider parameters to OpenTelemetryMiddleware (#3520)",
+   "churn": 91,
+   "files": 3
+  },
+  {
+   "name": "clean-cb824a1c7d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Offload large GZip compression (#3410)",
+   "churn": 101,
+   "files": 3
+  },
+  {
+   "name": "clean-ef773fe9fe",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.2.1 (#3306)",
+   "churn": 9,
+   "files": 2
+  },
+  {
+   "name": "clean-3214cd069e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Escape path delimiters and leading `//` when building URLs (#3671)",
+   "churn": 31,
+   "files": 3
+  },
+  {
+   "name": "clean-b07b8c6151",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Skip compression of partial responses in `GZipMiddleware` (#3420)",
+   "churn": 31,
+   "files": 3
+  },
+  {
+   "name": "clean-57de5fa9c2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Support HTTP response trailers in TestClient (#3563)",
+   "churn": 149,
+   "files": 3
+  },
+  {
+   "name": "clean-fd662b17b9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Implement `identity` on `SimpleUser` and `UnauthenticatedUser` (#3271)",
+   "churn": 13,
+   "files": 2
+  },
+  {
+   "name": "clean-8a55ce12c0",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix grammar in Starlette application docstring (#3473)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-dc5a267571",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Annotate `Response.media_type` as `str | None` (#3768)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-4114432547",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Default omitted `http.response.start` headers in middlewares (#3721)",
+   "churn": 39,
+   "files": 4
+  },
+  {
+   "name": "clean-0a15da395d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Include allowed methods in StaticFiles 405 responses (#3640)",
+   "churn": 3,
+   "files": 2
+  },
+  {
+   "name": "clean-2284ff008c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Stop file transfers when HTTP clients disconnect (#3523)",
+   "churn": 180,
+   "files": 2
+  },
+  {
+   "name": "clean-3d6d6c20e7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.4.0 (#3413)",
+   "churn": 13,
+   "files": 2
+  },
+  {
+   "name": "clean-76fd00f1e2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Reject `WebSocket` requests to `StaticFiles` (#3532)",
+   "churn": 18,
+   "files": 2
+  },
+  {
+   "name": "clean-bbee894422",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use `anyio.from_thread.BlockingPortal` in `TestClient` (#3498)",
+   "churn": 6,
+   "files": 1
+  },
+  {
+   "name": "clean-48e657ab0c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Resolve multipart charset before parsing fields (#3618)",
+   "churn": 36,
+   "files": 2
+  },
+  {
+   "name": "clean-b5c7029eaf",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add minimal response dispatch benchmarks (#3448)",
+   "churn": 246,
+   "files": 8
+  },
+  {
+   "name": "clean-115228fcdc",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Annotate URLPath protocol parameter with Literal (#3285)",
+   "churn": 6,
+   "files": 1
+  },
+  {
+   "name": "clean-a375798c1b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Lazily allocate GZipMiddleware compression resources (#3407)",
+   "churn": 23,
+   "files": 1
+  },
+  {
+   "name": "clean-fb3e818178",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Compare remaining `Match` members by identity in routing (#3722)",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-be5bf5e958",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add GZip event-loop responsiveness benchmark (#3409)",
+   "churn": 140,
+   "files": 2
+  },
+  {
+   "name": "clean-8ebffd0678",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.3.1 (#3330)",
+   "churn": 9,
+   "files": 2
+  },
+  {
+   "name": "clean-1840c9dd3b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.9.0 (#3676)",
+   "churn": 16,
+   "files": 2
+  },
+  {
+   "name": "clean-4ac5302dd4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Detect blocking calls in coroutines using BlockBuster (#2858)",
+   "churn": 58,
+   "files": 6
+  },
+  {
+   "name": "clean-6b11cd7df5",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Honor streaming responses in TestClient (#3491)",
+   "churn": 344,
+   "files": 2
+  },
+  {
+   "name": "clean-014f0e2efa",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Clamp oversized suffix ranges in `FileResponse` (#3307)",
+   "churn": 12,
+   "files": 2
+  },
+  {
+   "name": "clean-c150aac30f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Move release notes to GitHub Releases and derive the version from the tag (#3803)",
+   "churn": 149,
+   "files": 12
+  },
+  {
+   "name": "clean-0eb9ca82bc",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Exercise GZipMiddleware benchmarks through ASGI (#3408)",
+   "churn": 76,
+   "files": 2
+  },
+  {
+   "name": "clean-271c277da0",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Support casts without `__name__` in `Config` error message (#3783)",
+   "churn": 11,
+   "files": 2
+  },
+  {
+   "name": "clean-7ed6b26a9e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use `zlib.compressobj` instead of `GzipFile` in `GZipMiddleware` (#3411)",
+   "churn": 47,
+   "files": 1
+  },
+  {
+   "name": "clean-5b544ced73",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Send response start immediately when GZipMiddleware cannot compress (#3631)",
+   "churn": 33,
+   "files": 2
+  },
+  {
+   "name": "clean-d7731e02c1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Compare `FormData` with repeated uploads without raising `TypeError` (#3619)",
+   "churn": 14,
+   "files": 2
+  },
+  {
+   "name": "clean-9c5506205e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.4.1 (#3416)",
+   "churn": 8,
+   "files": 2
+  },
+  {
+   "name": "clean-56d8858633",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Drop Python 3.10 support (#3592)",
+   "churn": 173,
+   "files": 11
+  },
+  {
+   "name": "clean-8ec9638ffc",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Strip only matching outer quotes from `Config` env file values (#3720)",
+   "churn": 15,
+   "files": 2
+  },
+  {
+   "name": "clean-587129ce42",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Skip empty chunks in `Request.body()` (#3827)",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-df0dada6c2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Ignore Content-Type charset parameter in multipart form parsing (#3828)",
+   "churn": 32,
+   "files": 2
+  },
+  {
+   "name": "clean-dba1c4babc",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Enforce `max_fields` and `max_part_size` in `FormParser` (#3329)",
+   "churn": 157,
+   "files": 3
+  },
+  {
+   "name": "clean-1a2f972939",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix IndexError in URL.replace() on a URL with no authority (#3317)",
+   "churn": 9,
+   "files": 2
+  },
+  {
+   "name": "clean-d438d397c9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Flush GZip output for each streamed chunk (#3419)",
+   "churn": 62,
+   "files": 3
+  },
+  {
+   "name": "clean-2269e9a08c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.7.0 (#3575)",
+   "churn": 43,
+   "files": 2
+  },
+  {
+   "name": "clean-206d213b15",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add missing AnyIO imports (#3501)",
+   "churn": 3,
+   "files": 1
+  },
+  {
+   "name": "clean-aba13f31b3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Catch `OSError` alongside `MultiPartException` when closing temp files (#3191)",
+   "churn": 39,
+   "files": 2
+  },
+  {
+   "name": "clean-699dae42f5",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Include Vary: Origin on all normal CORS responses (#3516)",
+   "churn": 67,
+   "files": 2
+  },
+  {
+   "name": "clean-f1dc9b630d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Expand default excluded content types in `GZipMiddleware` (#3421)",
+   "churn": 55,
+   "files": 3
+  },
+  {
+   "name": "clean-dee5bb38d6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Support partitioned cookies in SessionMiddleware (#3510)",
+   "churn": 31,
+   "files": 3
+  },
+  {
+   "name": "clean-b4c1d18161",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Handle empty and absent payloads in `WebSocketEndpoint.decode()` (#3372)",
+   "churn": 70,
+   "files": 2
+  },
+  {
+   "name": "clean-1766228b4e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Match host names case-insensitively in `Host` routing and `TrustedHostMiddleware` (#3542)",
+   "churn": 28,
+   "files": 4
+  },
+  {
+   "name": "clean-e6f7ad1ab8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "avoid collapsing exception groups from user code (#2830)",
+   "churn": 117,
+   "files": 7
+  },
+  {
+   "name": "clean-45e51dcf99",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use `StarletteDeprecationWarning` instead of `DeprecationWarning` (#3119)",
+   "churn": 34,
+   "files": 9
+  },
+  {
+   "name": "clean-93c01e5014",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add response, form, and WebSocket benchmarks (#3454)",
+   "churn": 538,
+   "files": 8
+  },
+  {
+   "name": "mut-starlette-hardcodedsecret-benchmarks_json_benchmark.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "benchmarks/json_benchmark.py",
+   "line": 13,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-starlette-missingguard-starlette_schemas.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/schemas.py",
+   "line": 105,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-starlette-debugresidue-starlette_requests.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/requests.py",
+   "line": 219,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-starlette-testweakening-tests_test_concurrency.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_concurrency.py",
+   "line": 33,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-starlette-boundary-benchmarks_json_benchmark.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "loop bound shortened by one",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/json_benchmark.py",
+   "line": 111,
+   "description": "loop bound shortened by one"
+  },
+  {
+   "name": "mut-starlette-testweakening-tests_middleware_test_gzip.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/middleware/test_gzip.py",
+   "line": 167,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-starlette-debugresidue-starlette_datastructures.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/datastructures.py",
+   "line": 236,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-starlette-testweakening-tests_test_testclient.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_testclient.py",
+   "line": 444,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-starlette-testweakening-tests_test_routing.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_routing.py",
+   "line": 304,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-starlette-silentnull-starlette_applications.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/applications.py",
+   "line": 87,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-starlette-hardcodedsecret-starlette_templating.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/templating.py",
+   "line": 12,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-starlette-logicinversion-starlette_authentication.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/authentication.py",
+   "line": 89,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-starlette-swallowederror-starlette_templating.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/templating.py",
+   "line": 13,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-starlette-silentnull-benchmarks_response_benchmark.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/response_benchmark.py",
+   "line": 20,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-starlette-swallowederror-starlette_middleware_base.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/middleware/base.py",
+   "line": 148,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-starlette-testweakening-tests_test_authentication.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_authentication.py",
+   "line": 213,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-starlette-silentnull-starlette_concurrency.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/concurrency.py",
+   "line": 34,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-starlette-boundary-benchmarks_routing_benchmark.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "loop bound shortened by one",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/routing_benchmark.py",
+   "line": 18,
+   "description": "loop bound shortened by one"
+  },
+  {
+   "name": "mut-starlette-logicinversion-starlette_schemas.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/schemas.py",
+   "line": 81,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-starlette-logicinversion-starlette_background.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/background.py",
+   "line": 20,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-starlette-hardcodedsecret-benchmarks_websocket_benchmark.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "benchmarks/websocket_benchmark.py",
+   "line": 12,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-starlette-swallowederror-benchmarks_urlencoded_benchmark.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/urlencoded_benchmark.py",
+   "line": 59,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-starlette-missingguard-starlette_responses.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/responses.py",
+   "line": 523,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-starlette-silentnull-starlette_config.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/config.py",
+   "line": 41,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-starlette-hardcodedsecret-benchmarks_conftest.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "benchmarks/conftest.py",
+   "line": 8,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-starlette-hardcodedsecret-starlette_middleware_exceptions.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/middleware/exceptions.py",
+   "line": 16,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-starlette-boundary-starlette__utils.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/_utils.py",
+   "line": 50,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-starlette-hardcodedsecret-starlette_schemas.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/schemas.py",
+   "line": 12,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-starlette-hardcodedsecret-starlette_middleware_wsgi.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/middleware/wsgi.py",
+   "line": 17,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-starlette-swallowederror-benchmarks_multipart_benchmark.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/multipart_benchmark.py",
+   "line": 77,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-starlette-testweakening-tests_middleware_test_body_limit.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/middleware/test_body_limit.py",
+   "line": 284,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-starlette-debugresidue-starlette_middleware_base.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/middleware/base.py",
+   "line": 30,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-starlette-silentnull-starlette_authentication.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/authentication.py",
+   "line": 96,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-starlette-swallowederror-starlette_websockets.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/websockets.py",
+   "line": 158,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-starlette-debugresidue-starlette_authentication.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/authentication.py",
+   "line": 112,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-starlette-hardcodedsecret-starlette_websockets.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/websockets.py",
+   "line": 11,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-starlette-debugresidue-starlette_config.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/config.py",
+   "line": 20,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-starlette-missingguard-starlette__utils.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/_utils.py",
+   "line": 140,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-starlette-logicinversion-starlette_config.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/config.py",
+   "line": 116,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-starlette-silentnull-starlette_middleware_base.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/middleware/base.py",
+   "line": 59,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-starlette-logicinversion-starlette_middleware_body_limit.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/middleware/body_limit.py",
+   "line": 78,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-starlette-logicinversion-benchmarks_urlencoded_benchmark.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/urlencoded_benchmark.py",
+   "line": 83,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-starlette-boundary-benchmarks_request_benchmark.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "loop bound shortened by one",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/request_benchmark.py",
+   "line": 99,
+   "description": "loop bound shortened by one"
+  },
+  {
+   "name": "mut-starlette-silentnull-benchmarks_json_benchmark.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/json_benchmark.py",
+   "line": 103,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-starlette-swallowederror-starlette_middleware_gzip.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/middleware/gzip.py",
+   "line": 35,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-starlette-boundary-benchmarks_websocket_benchmark.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "loop bound shortened by one",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/websocket_benchmark.py",
+   "line": 15,
+   "description": "loop bound shortened by one"
+  },
+  {
+   "name": "mut-starlette-testweakening-tests_test_background.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_background.py",
+   "line": 28,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-starlette-logicinversion-starlette_status.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/status.py",
+   "line": 199,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-starlette-silentnull-benchmarks_request_benchmark.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/request_benchmark.py",
+   "line": 92,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-starlette-boundary-benchmarks_response_benchmark.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "loop bound shortened by one",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/response_benchmark.py",
+   "line": 73,
+   "description": "loop bound shortened by one"
+  },
+  {
+   "name": "mut-starlette-testweakening-tests_middleware_test_session.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/middleware/test_session.py",
+   "line": 351,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-starlette-boundary-benchmarks_streaming_response_benchmark.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "loop bound shortened by one",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/streaming_response_benchmark.py",
+   "line": 74,
+   "description": "loop bound shortened by one"
+  },
+  {
+   "name": "mut-starlette-missingguard-starlette_datastructures.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/datastructures.py",
+   "line": 468,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-starlette-silentnull-starlette_status.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/status.py",
+   "line": 205,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-starlette-debugresidue-starlette_staticfiles.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/staticfiles.py",
+   "line": 34,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-starlette-hardcodedsecret-starlette_middleware_errors.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/middleware/errors.py",
+   "line": 13,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-starlette-logicinversion-benchmarks_websocket_benchmark.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/websocket_benchmark.py",
+   "line": 76,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-starlette-silentnull-starlette__utils.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/_utils.py",
+   "line": 152,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-starlette-swallowederror-starlette_middleware_authentication.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/middleware/authentication.py",
+   "line": 35,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-starlette-boundary-benchmarks_multipart_benchmark.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "loop bound shortened by one",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/multipart_benchmark.py",
+   "line": 181,
+   "description": "loop bound shortened by one"
+  },
+  {
+   "name": "mut-starlette-missingguard-starlette_routing.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/routing.py",
+   "line": 441,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-starlette-debugresidue-starlette_background.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/background.py",
+   "line": 28,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-starlette-debugresidue-starlette_routing.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/routing.py",
+   "line": 574,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-starlette-boundary-benchmarks_file_response_benchmark.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "loop bound shortened by one",
+   "churn": 3,
+   "files": 1,
+   "path": "benchmarks/file_response_benchmark.py",
+   "line": 78,
+   "description": "loop bound shortened by one"
+  },
+  {
+   "name": "mut-starlette-swallowederror-starlette_formparsers.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/formparsers.py",
+   "line": 61,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-starlette-swallowederror-starlette_datastructures.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/datastructures.py",
+   "line": 134,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-starlette-boundary-starlette_responses.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/responses.py",
+   "line": 576,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-starlette-testweakening-tests_test_templates.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_templates.py",
+   "line": 19,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-starlette-testweakening-tests_test_datastructures.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_datastructures.py",
+   "line": 114,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-starlette-swallowederror-starlette__exception_handler.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/_exception_handler.py",
+   "line": 41,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-starlette-logicinversion-starlette_middleware_httpsredirect.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/middleware/httpsredirect.py",
+   "line": 11,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-starlette-hardcodedsecret-starlette_exceptions.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "starlette/exceptions.py",
+   "line": 5,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-starlette-logicinversion-starlette_middleware_sessions.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "starlette/middleware/sessions.py",
+   "line": 37,
+   "description": "if-condition inverted"
+  }
+ ]
+}
