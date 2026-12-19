@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reviewgate"
+version = "0.1.0"
+description = "Review-capacity triage: order a diff queue by real risk and record what a review budget did not cover."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "ZARVADON" }]
+dependencies = []
+
+[project.scripts]
+reviewgate = "reviewgate.cli:main"
+
+[tool.setuptools]
+packages = ["reviewgate"]
