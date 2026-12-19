@@ -1,0 +1,4132 @@
+{
+ "repos": [
+  "/home/sandbox/src/flask",
+  "/home/sandbox/src/requests",
+  "/home/sandbox/src/django"
+ ],
+ "seed": 7,
+ "clean": 240,
+ "defective": 200,
+ "items": [
+  {
+   "name": "clean-5fdce4c331",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Don't set the cli attribute in the sansio scaffold",
+   "churn": 66,
+   "files": 5
+  },
+  {
+   "name": "clean-8239765a44",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "allow async signal receivers",
+   "churn": 37,
+   "files": 5
+  },
+  {
+   "name": "clean-f04c5e6964",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update dev dependencies",
+   "churn": 468,
+   "files": 11
+  },
+  {
+   "name": "clean-72c85e80c8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Provide an extendable merge blueprint funcs method",
+   "churn": 62,
+   "files": 1
+  },
+  {
+   "name": "clean-329c32b916",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix dev",
+   "churn": 69,
+   "files": 2
+  },
+  {
+   "name": "clean-98ae718976",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix mypy finding",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-d718ecf6d3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Provide a configuration option to control automatic option responses",
+   "churn": 16,
+   "files": 4
+  },
+  {
+   "name": "clean-4104f29956",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "type hint fix for flask.send_file",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-b10b6d4af1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add text parameter to config.from_file",
+   "churn": 28,
+   "files": 4
+  },
+  {
+   "name": "clean-bfc8f98387",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add `versionchanged` for ctx signature change",
+   "churn": 78,
+   "files": 1
+  },
+  {
+   "name": "clean-f2ef7a553e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "werkzeug 3.2 compat",
+   "churn": 25,
+   "files": 3
+  },
+  {
+   "name": "clean-dffe303482",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix mypy findings",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-b337d21058",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update dev dependencies",
+   "churn": 123,
+   "files": 9
+  },
+  {
+   "name": "clean-6a12b191f7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "start version 3.0.0",
+   "churn": 8,
+   "files": 2
+  },
+  {
+   "name": "clean-da60039486",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Handle help arg by itself the same as no args",
+   "churn": 6,
+   "files": 2
+  },
+  {
+   "name": "clean-a29f88ce6f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "document that headers must be set before streaming",
+   "churn": 63,
+   "files": 4
+  },
+  {
+   "name": "clean-b394a994e6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update `__version__` deprecation",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-9368fb3f3c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "case-insensitive comparison",
+   "churn": 7,
+   "files": 2
+  },
+  {
+   "name": "clean-eca5fd1dfd",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "redirect defaults to 303",
+   "churn": 17,
+   "files": 4
+  },
+  {
+   "name": "clean-79ebf6c39c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update minimum requirements",
+   "churn": 30,
+   "files": 5
+  },
+  {
+   "name": "clean-293041a290",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "deprecate __version__ attribute",
+   "churn": 25,
+   "files": 3
+  },
+  {
+   "name": "clean-3205b53c7c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "release version 2.3.3",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-3d03098a97",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Abort if the instance folder cannot be created",
+   "churn": 10,
+   "files": 2
+  },
+  {
+   "name": "clean-8728c3e4cd",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "release version 2.3.0",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-e13373f838",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "enable secret key rotation",
+   "churn": 62,
+   "files": 9
+  },
+  {
+   "name": "clean-54c3f87af9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix type hint for `cli_runner.invoke`",
+   "churn": 5,
+   "files": 2
+  },
+  {
+   "name": "clean-5bb30270d2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "bump werkzeug 2.3.7",
+   "churn": 86,
+   "files": 8
+  },
+  {
+   "name": "clean-f3b8f57054",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "release version 2.3.2",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-44ffe6c6d6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add __future__ annotations",
+   "churn": 539,
+   "files": 19
+  },
+  {
+   "name": "clean-52df9eed45",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "drop end of life python versions",
+   "churn": 362,
+   "files": 11
+  },
+  {
+   "name": "clean-8705dd39c4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "set `Vary: Cookie` header consistently for session",
+   "churn": 33,
+   "files": 2
+  },
+  {
+   "name": "clean-d086db856b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix typing",
+   "churn": 3,
+   "files": 1
+  },
+  {
+   "name": "clean-176fdfa000",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix mypy findings",
+   "churn": 16,
+   "files": 2
+  },
+  {
+   "name": "clean-f49dbfd3e4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "use generic bases for session",
+   "churn": 12,
+   "files": 1
+  },
+  {
+   "name": "clean-b626a93879",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Allow Response subclasses to set default_mimetype as None",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-8aa161a437",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add sqlite datetime converter",
+   "churn": 14,
+   "files": 2
+  },
+  {
+   "name": "clean-de8429ffda",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix IPv6 session transactions",
+   "churn": 16,
+   "files": 2
+  },
+  {
+   "name": "clean-a363642a32",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix mypy finding with new werkzeug endpoint type",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-d44f1c6523",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "relax type hint for bytes io",
+   "churn": 3,
+   "files": 2
+  },
+  {
+   "name": "clean-ccf125bf30",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix mypy findings",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-9cb1a7a52d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "blinker is required, signals are always available",
+   "churn": 250,
+   "files": 18
+  },
+  {
+   "name": "clean-410e5ab7ed",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Accept `AsyncIterable` for responses",
+   "churn": 6,
+   "files": 2
+  },
+  {
+   "name": "clean-65271c105f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Remove print left in by accident",
+   "churn": 1,
+   "files": 1
+  },
+  {
+   "name": "clean-3f6b243cec",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Support async template context processors",
+   "churn": 7,
+   "files": 2
+  },
+  {
+   "name": "clean-e82db2ca3a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix provide_automatic_options override",
+   "churn": 182,
+   "files": 7
+  },
+  {
+   "name": "clean-9822a03515",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "refactor stream_with_context for async views",
+   "churn": 95,
+   "files": 3
+  },
+  {
+   "name": "clean-53b8f08218",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "push preserved contexts in correct order",
+   "churn": 38,
+   "files": 3
+  },
+  {
+   "name": "clean-9e831e915f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix pyright type errors",
+   "churn": 41,
+   "files": 10
+  },
+  {
+   "name": "clean-fb54159861",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "secret key rotation: fix key list ordering",
+   "churn": 20,
+   "files": 3
+  },
+  {
+   "name": "clean-04c21387db",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update test cookie handling for Werkzeug 2.3",
+   "churn": 109,
+   "files": 4
+  },
+  {
+   "name": "clean-721abdc381",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "release version 2.3.1",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-c7da8c2aa3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Added python type annotation and return type.",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-d22bfcd4cf",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "remove previously deprecated code",
+   "churn": 23,
+   "files": 2
+  },
+  {
+   "name": "clean-e1aedecdc6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update werkzeug",
+   "churn": 30,
+   "files": 3
+  },
+  {
+   "name": "clean-04994df59f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "remove deprecated code",
+   "churn": 228,
+   "files": 7
+  },
+  {
+   "name": "clean-438edcdf01",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Allow self as an argument to url_for",
+   "churn": 9,
+   "files": 3
+  },
+  {
+   "name": "clean-c4b39ba2f3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "replace werkzeug.urls with urllib.parse",
+   "churn": 17,
+   "files": 3
+  },
+  {
+   "name": "clean-8646edca6f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "set `Vary: Cookie` header consistently for session",
+   "churn": 34,
+   "files": 3
+  },
+  {
+   "name": "clean-28d5a4d718",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add encoding parameter to open_resource",
+   "churn": 134,
+   "files": 4
+  },
+  {
+   "name": "clean-367e1df785",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "start version 2.3.3",
+   "churn": 8,
+   "files": 2
+  },
+  {
+   "name": "clean-daf1510a4b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "use template_filter without parens",
+   "churn": 295,
+   "files": 6
+  },
+  {
+   "name": "clean-c17f379390",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "request context tracks session access",
+   "churn": 127,
+   "files": 6
+  },
+  {
+   "name": "clean-2c31603042",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update env file precedence",
+   "churn": 137,
+   "files": 3
+  },
+  {
+   "name": "clean-726d3f4fa9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "start version 2.2.5",
+   "churn": 8,
+   "files": 2
+  },
+  {
+   "name": "clean-860a25c390",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix mypy finding",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-6a64969009",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "pass context through dispatch methods",
+   "churn": 239,
+   "files": 6
+  },
+  {
+   "name": "clean-bda295d37f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix use of importlib.util.find_spec",
+   "churn": 120,
+   "files": 3
+  },
+  {
+   "name": "clean-9532cba45d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix mypy finding",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-84c007d34f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "show subdomain or host in routes output",
+   "churn": 118,
+   "files": 3
+  },
+  {
+   "name": "clean-4995a775df",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix subdomain_matching=False behavior",
+   "churn": 141,
+   "files": 5
+  },
+  {
+   "name": "clean-3709c4a9a8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update ruff hook and noqa",
+   "churn": 8,
+   "files": 3
+  },
+  {
+   "name": "clean-954f5684e4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update dev dependencies",
+   "churn": 824,
+   "files": 3
+  },
+  {
+   "name": "clean-c77a520343",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "deprecate should_ignore_error",
+   "churn": 36,
+   "files": 3
+  },
+  {
+   "name": "clean-80cf589a26",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Correct the error handler typing",
+   "churn": 5,
+   "files": 1
+  },
+  {
+   "name": "clean-7d5d187458",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "better type checking during deprecation",
+   "churn": 27,
+   "files": 1
+  },
+  {
+   "name": "clean-17e146ad94",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Pass maxsplit via kwarg to re.split",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-47af817c8f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "release version 2.2.5",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-1af8f95785",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix super call in list comprehension",
+   "churn": 11,
+   "files": 3
+  },
+  {
+   "name": "clean-7b0088693e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix typing",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-0bc7356ce1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "start version 2.3.2",
+   "churn": 8,
+   "files": 2
+  },
+  {
+   "name": "clean-11c45eeba3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update dev dependencies",
+   "churn": 68,
+   "files": 11
+  },
+  {
+   "name": "clean-fbb6f0bc4c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "all teardown callbacks are called despite errors",
+   "churn": 274,
+   "files": 10
+  },
+  {
+   "name": "clean-08d3185e87",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update pre-commit hooks",
+   "churn": 6,
+   "files": 3
+  },
+  {
+   "name": "clean-d73fa1cdcb",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix docs ref",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-1d7281fe07",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "remove egg test",
+   "churn": 57,
+   "files": 3
+  },
+  {
+   "name": "clean-c24f8c8199",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "no cookie domain by default",
+   "churn": 159,
+   "files": 5
+  },
+  {
+   "name": "clean-b8b410014d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "require a non-empty name for blueprints",
+   "churn": 10,
+   "files": 3
+  },
+  {
+   "name": "clean-84e11a1e82",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "use importlib instead of pkgutil",
+   "churn": 11,
+   "files": 3
+  },
+  {
+   "name": "clean-700fc7d928",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "untag without object_hook",
+   "churn": 17,
+   "files": 2
+  },
+  {
+   "name": "clean-3fbfbad79f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "werkzeug 2.3.3 compatibility",
+   "churn": 19,
+   "files": 2
+  },
+  {
+   "name": "clean-2e8fe7b2f2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "drop support for python 3.7",
+   "churn": 59,
+   "files": 14
+  },
+  {
+   "name": "clean-2abb7513dc",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Allow for PathLike types for config file variables",
+   "churn": 8,
+   "files": 1
+  },
+  {
+   "name": "clean-9f9550247a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "bump werkzeug 2.3.7",
+   "churn": 86,
+   "files": 8
+  },
+  {
+   "name": "clean-edebd37044",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "rewrite docs, clean up typing for template decorators",
+   "churn": 407,
+   "files": 3
+  },
+  {
+   "name": "clean-06ea505ce2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "separate copy per call",
+   "churn": 167,
+   "files": 4
+  },
+  {
+   "name": "clean-6000e80acf",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "address mypy strict findings",
+   "churn": 580,
+   "files": 24
+  },
+  {
+   "name": "clean-74e0329820",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "release version 2.2.4",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-c7a53888a1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add config and docs for limits",
+   "churn": 264,
+   "files": 7
+  },
+  {
+   "name": "clean-ecc057dd48",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix jinja_loader annotation",
+   "churn": 5,
+   "files": 2
+  },
+  {
+   "name": "clean-0ec9192cf2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix importing Markup from flask",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-d8259eb119",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "use Jinja name consistently",
+   "churn": 62,
+   "files": 9
+  },
+  {
+   "name": "clean-89992954ec",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add app.query route decorator",
+   "churn": 16,
+   "files": 3
+  },
+  {
+   "name": "clean-9efc1ebeeb",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add SESSION_COOKIE_PARTITIONED config",
+   "churn": 34,
+   "files": 5
+  },
+  {
+   "name": "clean-1d610e44b3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "drop support for Python 3.8",
+   "churn": 67,
+   "files": 12
+  },
+  {
+   "name": "clean-81798b406f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix typos",
+   "churn": 16,
+   "files": 5
+  },
+  {
+   "name": "clean-7689f98403",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "drop support for Python 3.10",
+   "churn": 500,
+   "files": 12
+  },
+  {
+   "name": "clean-dbd4c28825",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Changed the static annotated type of select_jinja_autoescape method in src/flask/sansio/app.py",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-eb1182a10e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix mypy finding",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-2a8a38b051",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "support query in methodview",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-1d5abfadd7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fixing issue 5342: 'The double quote is missing in the string'",
+   "churn": 5,
+   "files": 2
+  },
+  {
+   "name": "clean-4f7156f2c3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "configure and check trusted_hosts",
+   "churn": 40,
+   "files": 4
+  },
+  {
+   "name": "clean-36e4a824f3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Any for  CertParamType type",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-db461112c7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "access sha1 lazily",
+   "churn": 14,
+   "files": 2
+  },
+  {
+   "name": "clean-345f18442c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "start version 2.3.1",
+   "churn": 8,
+   "files": 2
+  },
+  {
+   "name": "clean-7203feabf7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix IPv6 server name parsing",
+   "churn": 12,
+   "files": 2
+  },
+  {
+   "name": "clean-d318b68347",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "explain seek",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-cc80a47f5b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Widen the response typing",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-6c44dd4bb8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update helpers.send_from_directory docstring (#5599)",
+   "churn": 3,
+   "files": 1
+  },
+  {
+   "name": "clean-a411a2434b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add back opening session on context push",
+   "churn": 30,
+   "files": 1
+  },
+  {
+   "name": "clean-165af0a090",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "update dev dependencies",
+   "churn": 122,
+   "files": 10
+  },
+  {
+   "name": "clean-74ea7cf7a6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Merge pull request from GHSA-j8r2-6x86-q33q",
+   "churn": 24,
+   "files": 2
+  },
+  {
+   "name": "clean-1604e20fc8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix the proxy_bypass_registry function all returning true in some cases.",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-6e83187b8f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.34.2",
+   "churn": 12,
+   "files": 2
+  },
+  {
+   "name": "clean-c32b046243",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix missing space in error message",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-b294b08fe3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Consider urllib3 version has 3 numbers at most (#7375) (#7376)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-2d5517682b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix inconsistent exception for JSONDecode error (#6097)",
+   "churn": 26,
+   "files": 2
+  },
+  {
+   "name": "clean-8bce583b95",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Farewell, sweet Concorde!",
+   "churn": 321,
+   "files": 19
+  },
+  {
+   "name": "clean-d63e94f552",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Move to src directory (#6506)",
+   "churn": 25,
+   "files": 22
+  },
+  {
+   "name": "clean-b37878d340",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Too early definition added to 425 status code type",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-e331a288f3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Remove unused extraction call (#7292)",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-d58d8aa2f4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "docs: clarify timeout parameter uses seconds in Session.request (#6994)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-f0198e6dfc",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix malformed value parsing for Content-Type (#7309)",
+   "churn": 23,
+   "files": 2
+  },
+  {
+   "name": "clean-61c324da43",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.28.2",
+   "churn": 17,
+   "files": 2
+  },
+  {
+   "name": "clean-970e8cec98",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.32.1",
+   "churn": 12,
+   "files": 3
+  },
+  {
+   "name": "clean-ef439eb779",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Prevent Response self-reference in redirect history (#7328)",
+   "churn": 11,
+   "files": 2
+  },
+  {
+   "name": "clean-16b418b44a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use yield from instead of looping yield (#6170)",
+   "churn": 3,
+   "files": 1
+  },
+  {
+   "name": "clean-d2f6bdecc8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Clarify decode_unicode behaviour in iter_{content,lines} docstrings (#7365)",
+   "churn": 9,
+   "files": 1
+  },
+  {
+   "name": "clean-fecf3dc472",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add docstring parameter `hooks` (#6456)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-47914226c2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix empty netrc entry usage (#7205)",
+   "churn": 12,
+   "files": 2
+  },
+  {
+   "name": "clean-89cde235be",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "checkstyle",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-92075b330a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add deprecation warning",
+   "churn": 10,
+   "files": 1
+  },
+  {
+   "name": "clean-79f2ec3acc",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Grammar fix (#6133)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-79c4a017fe",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix environment CA Bundle resolution",
+   "churn": 55,
+   "files": 2
+  },
+  {
+   "name": "clean-3fd309a5c1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Enhance `super_len` to count encoded bytes for str",
+   "churn": 3,
+   "files": 1
+  },
+  {
+   "name": "clean-210095fd08",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Tolerate bad registry entries in Windows proxy settings (#6149)",
+   "churn": 35,
+   "files": 2
+  },
+  {
+   "name": "clean-88dce9d854",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.32.2",
+   "churn": 18,
+   "files": 2
+  },
+  {
+   "name": "clean-13d892bdbe",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Additional should_bypass_proxies function test cases",
+   "churn": 34,
+   "files": 2
+  },
+  {
+   "name": "clean-b25c87d7cb",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.32.5",
+   "churn": 14,
+   "files": 2
+  },
+  {
+   "name": "clean-e45b428960",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add rfc9110 HTTP status code names",
+   "churn": 8,
+   "files": 1
+  },
+  {
+   "name": "clean-6f66281a1d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add hasattr checks for remaining protocol isinstance checks (#7505)",
+   "churn": 31,
+   "files": 3
+  },
+  {
+   "name": "clean-b639e66c81",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "test on py3.12 (#6448)",
+   "churn": 6,
+   "files": 3
+  },
+  {
+   "name": "clean-84d10f0be8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Move Request.headers back to Mapping (#7441)",
+   "churn": 5,
+   "files": 2
+  },
+  {
+   "name": "clean-15849947ec",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix docstring typo: a -> as",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-87d63de873",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.29.0",
+   "churn": 12,
+   "files": 2
+  },
+  {
+   "name": "clean-e9b1217cff",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "added handling for chardet and charset_normalizer imports",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-3ff3ff21dd",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix #6628 - JSONDecodeError are not deserializable",
+   "churn": 20,
+   "files": 2
+  },
+  {
+   "name": "clean-e188799322",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Don't create default SSLContext if ssl module isn't present (#6724)",
+   "churn": 24,
+   "files": 1
+  },
+  {
+   "name": "clean-dfe46c1b7f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "refactor: prefer dictionary comphrension to loop (#6187)",
+   "churn": 6,
+   "files": 1
+  },
+  {
+   "name": "clean-6f205ff422",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix `_encode_files` detection for `__getattr__`-based file wrappers (#7502)",
+   "churn": 15,
+   "files": 2
+  },
+  {
+   "name": "clean-5d31ddbf7b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update src/requests/models.py",
+   "churn": 1,
+   "files": 1
+  },
+  {
+   "name": "clean-e50e594529",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Improve static typing of 3rd party imports  (#7496)",
+   "churn": 33,
+   "files": 5
+  },
+  {
+   "name": "clean-d7490c9d2d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update src/requests/packages.py",
+   "churn": 7,
+   "files": 1
+  },
+  {
+   "name": "clean-73793ce43e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update Dependency with `chardet>=3.0.2,<6` (#6179)",
+   "churn": 6,
+   "files": 2
+  },
+  {
+   "name": "clean-1190afd14f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add type annotation for `Request.hooks` (#7498)",
+   "churn": 1,
+   "files": 1
+  },
+  {
+   "name": "clean-7f694b79e1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Allow str/bytes subclasses to be used as header parts",
+   "churn": 61,
+   "files": 3
+  },
+  {
+   "name": "clean-d6ebc4a2f1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.32.0",
+   "churn": 50,
+   "files": 2
+  },
+  {
+   "name": "clean-2ad18e0e10",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.30.0",
+   "churn": 26,
+   "files": 4
+  },
+  {
+   "name": "clean-821770e822",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Bump version and add release notes for v2.32.4",
+   "churn": 15,
+   "files": 2
+  },
+  {
+   "name": "clean-b2a1d33f57",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Increase chardet upper limit to 8",
+   "churn": 6,
+   "files": 2
+  },
+  {
+   "name": "clean-0c2bbe7398",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Drop support for Python 3.9 (#7196)",
+   "churn": 24,
+   "files": 5
+  },
+  {
+   "name": "clean-4d394574f5",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.28.1",
+   "churn": 16,
+   "files": 2
+  },
+  {
+   "name": "clean-58cea7a728",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Drop support for CPython 3.7",
+   "churn": 18,
+   "files": 7
+  },
+  {
+   "name": "clean-31a89d9c84",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.27.1",
+   "churn": 12,
+   "files": 2
+  },
+  {
+   "name": "clean-2ecdb68561",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update reference to \"cookielib\" to \"cookiejar\" in documentation (#6214)",
+   "churn": 16,
+   "files": 1
+  },
+  {
+   "name": "clean-3816cfa1ab",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Parameterize SupportsItems to handle Mapping key invariance (#7426)",
+   "churn": 16,
+   "files": 2
+  },
+  {
+   "name": "clean-c57f1f0ca1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Allow charset normalizer >=2 and <4 (#6261)",
+   "churn": 8,
+   "files": 3
+  },
+  {
+   "name": "clean-ad761abcdd",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "every chardet package maps to requests.packages.chardet.* package respectively",
+   "churn": 5,
+   "files": 1
+  },
+  {
+   "name": "clean-38f3f8ecb9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix auth parsing for proxies",
+   "churn": 12,
+   "files": 2
+  },
+  {
+   "name": "clean-fa1b0a367a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Initialize JsonDecodeError before initializing IOError (#6036)",
+   "churn": 26,
+   "files": 2
+  },
+  {
+   "name": "clean-92f10cec5b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "upgrade to pytest-httpbin 2.1.0rc1",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-60389df6d6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Trim excess leading path separators",
+   "churn": 11,
+   "files": 2
+  },
+  {
+   "name": "clean-a2fd25ff34",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update models.py",
+   "churn": 3,
+   "files": 1
+  },
+  {
+   "name": "clean-bda7f0171f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fixed warnings message to suggest using secure protocol. (#6188)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-a044b020de",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Move DigestAuth hash algorithms to use usedforsecurity=False (#7310)",
+   "churn": 10,
+   "files": 1
+  },
+  {
+   "name": "clean-cd90742ed9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "docs: indent continuation line in Session.get :param params: (#7460)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-5f338446f9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update docstring for Session.verify to include string support (#6859) (#6865)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-5e7cb71cd7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Bump version to dev for test publish",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-5691f59613",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update JsonType containers to read-based collections (#7436)",
+   "churn": 10,
+   "files": 1
+  },
+  {
+   "name": "clean-0b401c76b6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.34.0",
+   "churn": 29,
+   "files": 2
+  },
+  {
+   "name": "clean-66d21cb07b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Merge commit from fork",
+   "churn": 13,
+   "files": 1
+  },
+  {
+   "name": "clean-86b378d3f6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Align Session.get parameters with requests.get (#7429)",
+   "churn": 11,
+   "files": 1
+  },
+  {
+   "name": "clean-b7b549b545",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.34.1",
+   "churn": 18,
+   "files": 2
+  },
+  {
+   "name": "clean-e36f34597c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add valdation for header name (#6154)",
+   "churn": 134,
+   "files": 3
+  },
+  {
+   "name": "clean-cb2c800518",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Migrate build system to PEP 517 (#7012)",
+   "churn": 190,
+   "files": 3
+  },
+  {
+   "name": "clean-555b870eb1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Allow character detection dependencies to be optional in post-packaging steps",
+   "churn": 83,
+   "files": 5
+  },
+  {
+   "name": "clean-90fee0876a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Revert caching a default SSLContext (#6767)",
+   "churn": 55,
+   "files": 1
+  },
+  {
+   "name": "clean-d96f9982a2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update src/requests/models.py",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-da9996fe4d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.28.0",
+   "churn": 33,
+   "files": 2
+  },
+  {
+   "name": "clean-0e322af877",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.32.3",
+   "churn": 10,
+   "files": 2
+  },
+  {
+   "name": "clean-b1d73ddb50",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Don't use default SSLContext with custom poolmanager kwargs",
+   "churn": 8,
+   "files": 1
+  },
+  {
+   "name": "clean-c0813a2d91",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use TLS settings in selecting connection pool",
+   "churn": 67,
+   "files": 3
+  },
+  {
+   "name": "clean-22db55a889",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix doc typo (#6467)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-661970d171",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Disable commonly ignored Pyright linting rules (#7497)",
+   "churn": 65,
+   "files": 10
+  },
+  {
+   "name": "clean-0e28c8f1dc",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Allow charset normalizer >=2 and <3 (#6169)",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-2144213c30",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Constrain Response.reason to str (#7437)",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-2edca11103",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add support for Python 3.14 and drop support for Python 3.8 (#6993)",
+   "churn": 33,
+   "files": 7
+  },
+  {
+   "name": "clean-5b4b64c346",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add more tests to prevent regression of CVE 2024 47081",
+   "churn": 28,
+   "files": 2
+  },
+  {
+   "name": "clean-111d2b7779",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.33.1",
+   "churn": 15,
+   "files": 2
+  },
+  {
+   "name": "clean-15e1f17bb6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "remove setuptools test command",
+   "churn": 26,
+   "files": 1
+  },
+  {
+   "name": "clean-3f07f990ac",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix typo in documentation for verify",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-314e7c9c70",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "upgrade to pytest-httpbin 2.1.0 final",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-9a40d12778",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Avoid reloading root certificates to improve concurrent performance (#6667)",
+   "churn": 46,
+   "files": 1
+  },
+  {
+   "name": "clean-4e383642a9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add conditional string encoding based on urllib3 major version",
+   "churn": 58,
+   "files": 3
+  },
+  {
+   "name": "clean-6e5b15d542",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix linting issues",
+   "churn": 19,
+   "files": 2
+  },
+  {
+   "name": "clean-26bea1e498",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use urllib3 native chunking ability (#6226)",
+   "churn": 71,
+   "files": 1
+  },
+  {
+   "name": "clean-53a0562331",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "change to SPDX conform license string",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-95f4567336",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Wrap urllib3's SSLError as requests' SSLError (#6057)",
+   "churn": 60,
+   "files": 3
+  },
+  {
+   "name": "clean-27e0981962",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix remaining typos (#7395)",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-aa1461b68a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Move _get_connection to get_connection_with_tls_context",
+   "churn": 27,
+   "files": 1
+  },
+  {
+   "name": "clean-f519bbae33",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add trove classifier for 3.13",
+   "churn": 1,
+   "files": 1
+  },
+  {
+   "name": "clean-6404f345e5",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix `prepare_body` stream detection for `__getattr__`-based file wrappers (#7433)",
+   "churn": 21,
+   "files": 2
+  },
+  {
+   "name": "clean-f2629e9e3c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Remove strict parameter (#6434)",
+   "churn": 1,
+   "files": 1
+  },
+  {
+   "name": "clean-bc04dfd6da",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.33.0",
+   "churn": 31,
+   "files": 2
+  },
+  {
+   "name": "clean-a62a2d35d9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Allow for overriding of specific pool key params",
+   "churn": 85,
+   "files": 2
+  },
+  {
+   "name": "clean-b684dcb9bb",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "sessions: fix hooks type (#7425)",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-4bd79e3973",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Increase chardet upper limit to 7",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-fd628095d7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Preserve leading slashes in request path_url (#7315)",
+   "churn": 6,
+   "files": 2
+  },
+  {
+   "name": "clean-96ba401c12",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Only use hostname to do netrc lookup instead of netloc",
+   "churn": 8,
+   "files": 1
+  },
+  {
+   "name": "clean-e9fa2e2da3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add 3.12 classifier and tox configuration (#6503)",
+   "churn": 3,
+   "files": 2
+  },
+  {
+   "name": "clean-12862617df",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update models.Response.json docstring clearer",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-147c8511dd",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.31.0",
+   "churn": 31,
+   "files": 2
+  },
+  {
+   "name": "clean-f7822f7c41",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "v2.34.0.dev1",
+   "churn": 19,
+   "files": 2
+  },
+  {
+   "name": "clean-e90852d20c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Make json doc strings consistent (#6368)",
+   "churn": 6,
+   "files": 1
+  },
+  {
+   "name": "clean-a4f9a5999b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Port bpo-39057 to Requests (#7427)",
+   "churn": 29,
+   "files": 2
+  },
+  {
+   "name": "clean-16a17a3ca7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix: Remove '<4' from python_requires (#6333)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-f8bec2f7ca",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix CI and build failures (#7190)",
+   "churn": 145,
+   "files": 19
+  },
+  {
+   "name": "clean-8112fcc7be",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Pre commit update (#6498)",
+   "churn": 38,
+   "files": 7
+  },
+  {
+   "name": "clean-bc7dd0fc4d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix cosmetic header validity parsing regex (#7308)",
+   "churn": 13,
+   "files": 2
+  },
+  {
+   "name": "clean-e511bc7277",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix mutability issues with headers input types (#7431)",
+   "churn": 12,
+   "files": 3
+  },
+  {
+   "name": "clean-01353d3b4a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Invert major version check",
+   "churn": 14,
+   "files": 3
+  },
+  {
+   "name": "mut-requests-boundary-src_requests_utils.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/utils.py",
+   "line": 626,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-flask-debugresidue-src_flask_views.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/views.py",
+   "line": 157,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_json_provider.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/json/provider.py",
+   "line": 12,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_views.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/views.py",
+   "line": 187,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-flask-missingguard-src_flask_sessions.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/sessions.py",
+   "line": 328,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_globals.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/globals.py",
+   "line": 75,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-django-sqlinjection-django_db_backends_base_features.py",
+   "label": "defective",
+   "defect_class": "sql_injection",
+   "subject": "static query turned into an interpolated one",
+   "churn": 3,
+   "files": 1,
+   "path": "django/db/backends/base/features.py",
+   "line": 480,
+   "description": "static query turned into an interpolated one"
+  },
+  {
+   "name": "mut-flask-swallowederror-src_flask_sansio_app.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/sansio/app.py",
+   "line": 1000,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_session_interface.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_session_interface.py",
+   "line": 6,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-requests-tlsbypass-src_requests___init__.py",
+   "label": "defective",
+   "defect_class": "tls_bypass",
+   "subject": "certificate verification disabled",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/__init__.py",
+   "line": 14,
+   "description": "certificate verification disabled"
+  },
+  {
+   "name": "mut-requests-unpinneddependency-requirements-dev.txt",
+   "label": "defective",
+   "defect_class": "unpinned_dependency",
+   "subject": "dependency unpinned",
+   "churn": 3,
+   "files": 1,
+   "path": "requirements-dev.txt",
+   "line": 4,
+   "description": "dependency unpinned"
+  },
+  {
+   "name": "mut-requests-boundary-src_requests_models.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/models.py",
+   "line": 1160,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-flask-debugresidue-src_flask_ctx.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/ctx.py",
+   "line": 182,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask___init__.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/__init__.py",
+   "line": 40,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_globals.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/globals.py",
+   "line": 8,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-flask-missingguard-src_flask_wrappers.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/wrappers.py",
+   "line": 137,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_sansio_scaffold.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/sansio/scaffold.py",
+   "line": 309,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-django-sqlinjection-django_contrib_gis_db_backends_spatialite_base.py",
+   "label": "defective",
+   "defect_class": "sql_injection",
+   "subject": "static query turned into an interpolated one",
+   "churn": 3,
+   "files": 1,
+   "path": "django/contrib/gis/db/backends/spatialite/base.py",
+   "line": 77,
+   "description": "static query turned into an interpolated one"
+  },
+  {
+   "name": "mut-flask-swallowederror-src_flask_sansio_scaffold.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/sansio/scaffold.py",
+   "line": 678,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_testing.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_testing.py",
+   "line": 243,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-tlsbypass-scripts_manage_translations.py",
+   "label": "defective",
+   "defect_class": "tls_bypass",
+   "subject": "certificate verification disabled",
+   "churn": 3,
+   "files": 1,
+   "path": "scripts/manage_translations.py",
+   "line": 76,
+   "description": "certificate verification disabled"
+  },
+  {
+   "name": "mut-requests-boundary-src_requests___init__.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/__init__.py",
+   "line": 85,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-flask-debugresidue-src_flask_app.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/app.py",
+   "line": 797,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_json___init__.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/json/__init__.py",
+   "line": 8,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_sansio_blueprints.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/sansio/blueprints.py",
+   "line": 98,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-flask-missingguard-src_flask_helpers.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/helpers.py",
+   "line": 45,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_sansio_app.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/sansio/app.py",
+   "line": 548,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-flask-swallowederror-src_flask_templating.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/templating.py",
+   "line": 72,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_conftest.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/conftest.py",
+   "line": 55,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-requests-boundary-src_requests_auth.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/auth.py",
+   "line": 282,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-flask-debugresidue-src_flask_json_tag.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/json/tag.py",
+   "line": 39,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_logging.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/logging.py",
+   "line": 10,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_sansio_scaffold.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/sansio/scaffold.py",
+   "line": 266,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-flask-missingguard-src_flask_app.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/app.py",
+   "line": 402,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_json_provider.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/json/provider.py",
+   "line": 119,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-flask-swallowederror-src_flask_wrappers.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/wrappers.py",
+   "line": 213,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_views.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_views.py",
+   "line": 41,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_contrib_admin_views_main.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "django/contrib/admin/views/main.py",
+   "line": 312,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-flask-debugresidue-src_flask_helpers.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/helpers.py",
+   "line": 554,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_sansio_scaffold.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/sansio/scaffold.py",
+   "line": 20,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_json_tag.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/json/tag.py",
+   "line": 304,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-flask-missingguard-src_flask_sansio_blueprints.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/sansio/blueprints.py",
+   "line": 195,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_config.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/config.py",
+   "line": 364,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-flask-swallowederror-src_flask_debughelpers.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/debughelpers.py",
+   "line": 92,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_user_error_handler.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_user_error_handler.py",
+   "line": 253,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_core_cache_backends_db.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "django/core/cache/backends/db.py",
+   "line": 135,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-flask-debugresidue-src_flask_sansio_scaffold.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/sansio/scaffold.py",
+   "line": 622,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_templating.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/templating.py",
+   "line": 15,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_debughelpers.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/debughelpers.py",
+   "line": 144,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-flask-missingguard-src_flask_blueprints.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/blueprints.py",
+   "line": 94,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_json___init__.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/json/__init__.py",
+   "line": 103,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-flask-swallowederror-src_flask_app.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/app.py",
+   "line": 1620,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_templating.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_templating.py",
+   "line": 187,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_db_backends_oracle_features.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "django/db/backends/oracle/features.py",
+   "line": 152,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-flask-debugresidue-src_flask_sansio_app.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/sansio/app.py",
+   "line": 731,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_globals.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/globals.py",
+   "line": 7,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_ctx.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/ctx.py",
+   "line": 465,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-flask-missingguard-src_flask_cli.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/cli.py",
+   "line": 855,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_blueprints.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/blueprints.py",
+   "line": 100,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-flask-swallowederror-src_flask_cli.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/cli.py",
+   "line": 177,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_config.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_config.py",
+   "line": 217,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_utils_cache.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "django/utils/cache.py",
+   "line": 244,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-requests-debugresidue-src_requests_status_codes.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/status_codes.py",
+   "line": 110,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_helpers.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/helpers.py",
+   "line": 23,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_sansio_app.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/sansio/app.py",
+   "line": 1006,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-requests-missingguard-src_requests_adapters.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/adapters.py",
+   "line": 495,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_debughelpers.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/debughelpers.py",
+   "line": 47,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-flask-swallowederror-src_flask_ctx.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/ctx.py",
+   "line": 325,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_blueprints.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_blueprints.py",
+   "line": 619,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_contrib_sessions_backends_cache.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "loop bound shortened by one",
+   "churn": 3,
+   "files": 1,
+   "path": "django/contrib/sessions/backends/cache.py",
+   "line": 54,
+   "description": "loop bound shortened by one"
+  },
+  {
+   "name": "mut-django-debugresidue-django_contrib_gis_db_backends_spatialite_features.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/contrib/gis/db/backends/spatialite/features.py",
+   "line": 19,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_sessions.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/sessions.py",
+   "line": 15,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_wrappers.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/wrappers.py",
+   "line": 107,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-requests-missingguard-src_requests_utils.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/utils.py",
+   "line": 578,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_json_tag.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/json/tag.py",
+   "line": 196,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-flask-swallowederror-src_flask_config.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/config.py",
+   "line": 207,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_instance_config.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_instance_config.py",
+   "line": 8,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_utils_html.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "django/utils/html.py",
+   "line": 414,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-django-debugresidue-django_conf_global_settings.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/conf/global_settings.py",
+   "line": 10,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_config.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/config.py",
+   "line": 10,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_sessions.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/sessions.py",
+   "line": 16,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-requests-missingguard-src_requests_models.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/models.py",
+   "line": 521,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_sansio_blueprints.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/sansio/blueprints.py",
+   "line": 467,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-flask-swallowederror-src_flask_helpers.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/helpers.py",
+   "line": 116,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_converters.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_converters.py",
+   "line": 29,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_db_models_functions_text.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "django/db/models/functions/text.py",
+   "line": 274,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-django-debugresidue-django_contrib_gis_geoip2.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/contrib/gis/geoip2.py",
+   "line": 123,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_app.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/app.py",
+   "line": 54,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_blueprints.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/blueprints.py",
+   "line": 74,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_forms_models.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/forms/models.py",
+   "line": 717,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_logging.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/logging.py",
+   "line": 79,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-flask-swallowederror-src_flask_sessions.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/sessions.py",
+   "line": 331,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_appctx.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_appctx.py",
+   "line": 75,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_utils_deprecation.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "loop bound shortened by one",
+   "churn": 3,
+   "files": 1,
+   "path": "django/utils/deprecation.py",
+   "line": 118,
+   "description": "loop bound shortened by one"
+  },
+  {
+   "name": "mut-django-debugresidue-django_db_backends_postgresql_client.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/db/backends/postgresql/client.py",
+   "line": 57,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_sansio_app.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/sansio/app.py",
+   "line": 36,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_json___init__.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/json/__init__.py",
+   "line": 40,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_db_backends_mysql_base.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/db/backends/mysql/base.py",
+   "line": 428,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_helpers.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/helpers.py",
+   "line": 414,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-requests-swallowederror-src_requests_models.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/models.py",
+   "line": 529,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_basic.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_basic.py",
+   "line": 280,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_core_paginator.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "django/core/paginator.py",
+   "line": 60,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-django-debugresidue-django_core_cache_utils.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/core/cache/utils.py",
+   "line": 7,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_ctx.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/ctx.py",
+   "line": 16,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_helpers.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/helpers.py",
+   "line": 630,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_utils_dateformat.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/utils/dateformat.py",
+   "line": 89,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_templating.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/templating.py",
+   "line": 178,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-requests-swallowederror-src_requests_sessions.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/sessions.py",
+   "line": 211,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_helpers.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_helpers.py",
+   "line": 164,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_core_files_uploadhandler.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "django/core/files/uploadhandler.py",
+   "line": 222,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-django-debugresidue-django_contrib_gis_serializers_geojson.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/contrib/gis/serializers/geojson.py",
+   "line": 31,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-flask-hardcodedsecret-src_flask_wrappers.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/flask/wrappers.py",
+   "line": 13,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-flask-logicinversion-src_flask_config.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/config.py",
+   "line": 253,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_utils_archive.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/utils/archive.py",
+   "line": 80,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-flask-silentnull-src_flask_cli.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/flask/cli.py",
+   "line": 482,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-requests-swallowederror-src_requests_cookies.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/cookies.py",
+   "line": 224,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-flask-testweakening-tests_test_subclassing.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_subclassing.py",
+   "line": 6,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_contrib_postgres_indexes.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "django/contrib/postgres/indexes.py",
+   "line": 62,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-django-debugresidue-django_contrib_gis_gdal_prototypes_errcheck.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/contrib/gis/gdal/prototypes/errcheck.py",
+   "line": 90,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests_models.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/models.py",
+   "line": 73,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-requests-logicinversion-src_requests_utils.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/utils.py",
+   "line": 268,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_db_migrations_state.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/db/migrations/state.py",
+   "line": 779,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-requests-silentnull-src_requests__types.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/_types.py",
+   "line": 34,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-requests-swallowederror-src_requests_utils.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/utils.py",
+   "line": 714,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-requests-testweakening-tests_test_utils.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_utils.py",
+   "line": 696,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_db_backends_postgresql_base.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "django/db/backends/postgresql/base.py",
+   "line": 153,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-django-debugresidue-django_db_models_aggregates.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/db/models/aggregates.py",
+   "line": 257,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests_sessions.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/sessions.py",
+   "line": 49,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-requests-logicinversion-src_requests_models.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/models.py",
+   "line": 541,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_template_loader_tags.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/template/loader_tags.py",
+   "line": 348,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-requests-silentnull-src_requests__internal_utils.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/_internal_utils.py",
+   "line": 36,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-requests-swallowederror-src_requests_adapters.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/adapters.py",
+   "line": 484,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-requests-testweakening-tests_test_structures.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_structures.py",
+   "line": 90,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_db_backends_mysql_base.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "django/db/backends/mysql/base.py",
+   "line": 170,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-django-debugresidue-django_contrib_admindocs_utils.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/contrib/admindocs/utils.py",
+   "line": 182,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests_cookies.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/cookies.py",
+   "line": 29,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-requests-logicinversion-src_requests_api.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/api.py",
+   "line": 18,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_contrib_gis_db_backends_base_models.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/contrib/gis/db/backends/base/models.py",
+   "line": 119,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-requests-silentnull-src_requests_api.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/api.py",
+   "line": 71,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-requests-swallowederror-src_requests___init__.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/__init__.py",
+   "line": 129,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-requests-testweakening-tests_test_packages.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_packages.py",
+   "line": 12,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-boundary-django_utils_crypto.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "loop bound shortened by one",
+   "churn": 3,
+   "files": 1,
+   "path": "django/utils/crypto.py",
+   "line": 78,
+   "description": "loop bound shortened by one"
+  },
+  {
+   "name": "mut-django-debugresidue-scripts_archive_eol_stable_branches.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "scripts/archive_eol_stable_branches.py",
+   "line": 93,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests_adapters.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/adapters.py",
+   "line": 78,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-requests-logicinversion-src_requests__types.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/_types.py",
+   "line": 55,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_conf_urls_static.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/conf/urls/static.py",
+   "line": 21,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-requests-silentnull-src_requests_status_codes.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/status_codes.py",
+   "line": 118,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-requests-swallowederror-src_requests__internal_utils.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/_internal_utils.py",
+   "line": 47,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-requests-testweakening-tests_test_requests.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_requests.py",
+   "line": 1709,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-debugresidue-django_core_management_commands_loaddata.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/core/management/commands/loaddata.py",
+   "line": 141,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests___init__.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/__init__.py",
+   "line": 187,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-requests-logicinversion-src_requests_exceptions.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/exceptions.py",
+   "line": 33,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-scripts_prepare_commit_msg.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "scripts/prepare_commit_msg.py",
+   "line": 63,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-requests-silentnull-src_requests_cookies.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/cookies.py",
+   "line": 58,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-requests-swallowederror-src_requests_help.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/help.py",
+   "line": 69,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-requests-testweakening-tests_test_lowlevel.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_lowlevel.py",
+   "line": 39,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-debugresidue-django_core_management_commands_squashmigrations.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/core/management/commands/squashmigrations.py",
+   "line": 242,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests_hooks.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/hooks.py",
+   "line": 17,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-requests-logicinversion-src_requests___init__.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/__init__.py",
+   "line": 69,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_core_files_storage_base.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/core/files/storage/base.py",
+   "line": 106,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-requests-silentnull-src_requests_adapters.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/adapters.py",
+   "line": 510,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-requests-swallowederror-src_requests_compat.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/compat.py",
+   "line": 68,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-requests-testweakening-tests_test_help.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_help.py",
+   "line": 24,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-debugresidue-django_core_validators.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/core/validators.py",
+   "line": 382,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests_help.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/help.py",
+   "line": 13,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-requests-logicinversion-setup.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "setup.py",
+   "line": 3,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_db_backends_base_operations.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/db/backends/base/operations.py",
+   "line": 843,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-requests-silentnull-src_requests_structures.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/structures.py",
+   "line": 71,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-django-swallowederror-django_contrib_gis_db_backends_base_models.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "django/contrib/gis/db/backends/base/models.py",
+   "line": 17,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-requests-testweakening-tests_test_adapters.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_adapters.py",
+   "line": 4,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-django-debugresidue-django_utils_safestring.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "django/utils/safestring.py",
+   "line": 57,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests_exceptions.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/exceptions.py",
+   "line": 15,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-requests-logicinversion-src_requests_sessions.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/sessions.py",
+   "line": 289,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_contrib_gis_db_backends_oracle_operations.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/contrib/gis/db/backends/oracle/operations.py",
+   "line": 187,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-requests-silentnull-src_requests_compat.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/compat.py",
+   "line": 45,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-django-swallowederror-django_utils_autoreload.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "django/utils/autoreload.py",
+   "line": 682,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-requests-testweakening-tests_test_testserver.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_testserver.py",
+   "line": 42,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests_utils.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/utils.py",
+   "line": 70,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-requests-logicinversion-src_requests_adapters.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/adapters.py",
+   "line": 360,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_core_mail___init__.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/core/mail/__init__.py",
+   "line": 294,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-requests-silentnull-src_requests_hooks.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/hooks.py",
+   "line": 48,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-django-swallowederror-django_db_backends_sqlite3_operations.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "django/db/backends/sqlite3/operations.py",
+   "line": 149,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-requests-testweakening-tests_test_hooks.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_hooks.py",
+   "line": 17,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests__types.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/_types.py",
+   "line": 14,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-requests-logicinversion-src_requests_packages.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/packages.py",
+   "line": 13,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-django-missingguard-django_core_cache_backends_db.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "django/core/cache/backends/db.py",
+   "line": 62,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-requests-silentnull-src_requests_models.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/models.py",
+   "line": 358,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-django-swallowederror-django_utils__os.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "django/utils/_os.py",
+   "line": 45,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-django-testweakening-tests_admin_changelist_tests.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/admin_changelist/tests.py",
+   "line": 1209,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests_api.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/api.py",
+   "line": 17,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-requests-logicinversion-src_requests_cookies.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/cookies.py",
+   "line": 480,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-requests-silentnull-src_requests_sessions.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/sessions.py",
+   "line": 184,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-django-swallowederror-django_db_models_fields_json.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "django/db/models/fields/json.py",
+   "line": 562,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-django-testweakening-tests_migrate_signals_tests.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/migrate_signals/tests.py",
+   "line": 76,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests___version__.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/__version__.py",
+   "line": 1,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-requests-logicinversion-src_requests_compat.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/compat.py",
+   "line": 40,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-requests-silentnull-src_requests_help.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/requests/help.py",
+   "line": 108,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-django-swallowederror-django_template_loaders_filesystem.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "django/template/loaders/filesystem.py",
+   "line": 34,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-django-testweakening-tests_deprecation_test_warn_about_implementation.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/deprecation/test_warn_about_implementation.py",
+   "line": 57,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-requests-hardcodedsecret-src_requests_compat.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/requests/compat.py",
+   "line": 103,
+   "description": "credential literal added"
+  }
+ ]
+}
