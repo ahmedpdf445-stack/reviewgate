@@ -1,0 +1,1586 @@
+{
+ "repos": [
+  "/home/sandbox/src/httpx"
+ ],
+ "seed": 31,
+ "clean": 120,
+ "defective": 56,
+ "items": [
+  {
+   "name": "clean-1a660147ed",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add missing argument (#3023)",
+   "churn": 7,
+   "files": 2
+  },
+  {
+   "name": "clean-37593c1952",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fast path returns for normalize_path cases (#3189)",
+   "churn": 11,
+   "files": 1
+  },
+  {
+   "name": "clean-15d09a3bbc",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix: NO_PROXY should support IPv4, IPv6 and localhost (#2659)",
+   "churn": 34,
+   "files": 2
+  },
+  {
+   "name": "clean-59df8190a4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Raise ValueError on `Response.encoding` being set after `Response.text` has been accessed (#2852)",
+   "churn": 33,
+   "files": 3
+  },
+  {
+   "name": "clean-8327e13454",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "reuse the digest auth state to avoid unnecessary requests (#2463)",
+   "churn": 170,
+   "files": 3
+  },
+  {
+   "name": "clean-92e9dfb399",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update asgi.py docstring (#3210)",
+   "churn": 11,
+   "files": 1
+  },
+  {
+   "name": "clean-6045186f7d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update /advanced/#<anchor> links -> /advanced/clients/#<anchor> (#3123)",
+   "churn": 10,
+   "files": 1
+  },
+  {
+   "name": "clean-6d852d319a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix client.send() timeout new Request instance (#3116)",
+   "churn": 24,
+   "files": 2
+  },
+  {
+   "name": "clean-a6af45edac",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use '%20' for encoding spaces in query parameters. (#2543)",
+   "churn": 43,
+   "files": 3
+  },
+  {
+   "name": "clean-16e2830624",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "use # pragma: no cover instead of # pragma: nocover (#2471)",
+   "churn": 140,
+   "files": 25
+  },
+  {
+   "name": "clean-15e21e9ea3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Updating deprecated docstring Client() class (#3426)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-c5e9c82c90",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add sslcontext to the asynclient docstring (#2609)",
+   "churn": 3,
+   "files": 1
+  },
+  {
+   "name": "clean-609df7ecc0",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Reintroduce `URLTypes`. (#3288)",
+   "churn": 12,
+   "files": 3
+  },
+  {
+   "name": "clean-9751f76186",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Drop unneccessary `binascii` import (#2909)",
+   "churn": 3,
+   "files": 1
+  },
+  {
+   "name": "clean-adbcd0e0e7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Change extensions type (#2803)",
+   "churn": 8,
+   "files": 3
+  },
+  {
+   "name": "clean-a33c87852b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix `extensions` type annotation. (#3380)",
+   "churn": 9,
+   "files": 2
+  },
+  {
+   "name": "clean-85c5898d8e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Change LineDecoder to match stdlib splitlines, resulting in significant speed up (#2423)",
+   "churn": 124,
+   "files": 3
+  },
+  {
+   "name": "clean-87f39f12c9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add missing type hints to __init__(...) (#2938)",
+   "churn": 44,
+   "files": 11
+  },
+  {
+   "name": "clean-d293374b66",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Review URL percent escaping sets, from whatwg. (#3371)",
+   "churn": 98,
+   "files": 2
+  },
+  {
+   "name": "clean-fcf1bc73db",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 0.24.1 (#2702)",
+   "churn": 17,
+   "files": 2
+  },
+  {
+   "name": "clean-1e11096473",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fixed `iter_text` adding an empty string (#2998)",
+   "churn": 21,
+   "files": 3
+  },
+  {
+   "name": "clean-80960fa319",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 0.28.0. (#3419)",
+   "churn": 139,
+   "files": 6
+  },
+  {
+   "name": "clean-2318fd822c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Enabling `ruff` C416 (#3001)",
+   "churn": 82,
+   "files": 6
+  },
+  {
+   "name": "clean-10a3b68a71",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Delete setup.py (#2516)",
+   "churn": 31,
+   "files": 1
+  },
+  {
+   "name": "clean-ad06741d1e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Lazily import 'netrc' module (#2910)",
+   "churn": 5,
+   "files": 1
+  },
+  {
+   "name": "clean-5dda2aa306",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Just use default `safe=...` characters for `urlescape` (#3376)",
+   "churn": 20,
+   "files": 2
+  },
+  {
+   "name": "clean-301b8fb03a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix URLPattern examples (#2740)",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-0006ed0547",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "format (#3131)",
+   "churn": 16,
+   "files": 9
+  },
+  {
+   "name": "clean-472597fb6b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "More robust check for upload files in binary mode (#2630)",
+   "churn": 8,
+   "files": 1
+  },
+  {
+   "name": "clean-c894c553db",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Release 0.29 (#3871)",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-f3eb3c90fd",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Keep clients in sync (#3120)",
+   "churn": 9,
+   "files": 1
+  },
+  {
+   "name": "clean-cabd1c095e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Deprecate `app=...` in favor of explicit `WSGITransport`/`ASGITransport`. (#3050)",
+   "churn": 217,
+   "files": 6
+  },
+  {
+   "name": "clean-57aa5b08a4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Enable no_implicit_reexport (#2475)",
+   "churn": 13,
+   "files": 5
+  },
+  {
+   "name": "clean-1b7f39eb44",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use ruff format (#2901)",
+   "churn": 14,
+   "files": 5
+  },
+  {
+   "name": "clean-88a81c5d31",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "[fix] Use proxy ssl context consistently (#3175)",
+   "churn": 1,
+   "files": 1
+  },
+  {
+   "name": "clean-a7092af2fd",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Resolve queryparam quoting (#3187)",
+   "churn": 87,
+   "files": 2
+  },
+  {
+   "name": "clean-1d73150c1f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Cleanup response.json() method (#2911)",
+   "churn": 59,
+   "files": 3
+  },
+  {
+   "name": "clean-6622553979",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Cleanup `Request` method parameter. (#3378)",
+   "churn": 9,
+   "files": 2
+  },
+  {
+   "name": "clean-a54ecccd5b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "HTTPS proxies support (#2845)",
+   "churn": 4,
+   "files": 3
+  },
+  {
+   "name": "clean-fd60b1815c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Ruff linter: Use the default line-length (#2922)",
+   "churn": 147,
+   "files": 15
+  },
+  {
+   "name": "clean-12be5c44ca",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "add socks5h proxy support (#3178)",
+   "churn": 28,
+   "files": 4
+  },
+  {
+   "name": "clean-4cbf13ece2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Raise `TypeError` on invalid query params. (#2523)",
+   "churn": 13,
+   "files": 2
+  },
+  {
+   "name": "clean-b471f01d66",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Allow URLs where username or password contains unescaped '@'. (#2986)",
+   "churn": 58,
+   "files": 3
+  },
+  {
+   "name": "clean-32e25497a3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix ruff error and script (#2680)",
+   "churn": 6,
+   "files": 2
+  },
+  {
+   "name": "clean-392dbe45f0",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add support for zstd decoding (#3139)",
+   "churn": 174,
+   "files": 15
+  },
+  {
+   "name": "clean-ca51b4532a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Keep clients in sync (#3042)",
+   "churn": 15,
+   "files": 1
+  },
+  {
+   "name": "clean-08a557e3e2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 0.23.3 (#2540)",
+   "churn": 8,
+   "files": 2
+  },
+  {
+   "name": "clean-733595037a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add `socket_options` argument to `httpx.HTTPTransport` class (#2716)",
+   "churn": 18,
+   "files": 3
+  },
+  {
+   "name": "clean-41597adffa",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Move remaining utility functions from _utils.py to _models.py  (#3387)",
+   "churn": 242,
+   "files": 5
+  },
+  {
+   "name": "clean-9ae170a936",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix optional percent encoding behaviour. (#2671)",
+   "churn": 46,
+   "files": 2
+  },
+  {
+   "name": "clean-7c0cda153d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Improve InvalidURL error message. (#3250)",
+   "churn": 28,
+   "files": 3
+  },
+  {
+   "name": "clean-a8dd079be7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Raise TypeError if content is passed a 'dict' instance. (#2495)",
+   "churn": 9,
+   "files": 2
+  },
+  {
+   "name": "clean-b07d4e8ce4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 0.25.1 (#2923)",
+   "churn": 12,
+   "files": 2
+  },
+  {
+   "name": "clean-e9cabc8e1d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "made dependencies on certifi and httpcore only load when required (#3377)",
+   "churn": 101,
+   "files": 7
+  },
+  {
+   "name": "clean-47f4a96ffa",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Handle empty zstd responses (#3412)",
+   "churn": 31,
+   "files": 5
+  },
+  {
+   "name": "clean-c3585a5ccf",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 0.25.0 (#2801)",
+   "churn": 8,
+   "files": 2
+  },
+  {
+   "name": "clean-a682f6f1c7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix exception suppression in asgi transport (#2669)",
+   "churn": 19,
+   "files": 3
+  },
+  {
+   "name": "clean-18d7721c38",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use Mozilla documentation instead of `httpstatuses.com` for HTTP error reference (#2768)",
+   "churn": 14,
+   "files": 3
+  },
+  {
+   "name": "clean-abb994c0c2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Ensure all WSGITransport environs have a SERVER_PROTOCOL (#2708)",
+   "churn": 18,
+   "files": 2
+  },
+  {
+   "name": "clean-1b4e7fbb48",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Typing: always fill in generic type parameters (#2468)",
+   "churn": 57,
+   "files": 10
+  },
+  {
+   "name": "clean-7b19cd5f4b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Move utility functions from _utils.py to _client.py (#3389)",
+   "churn": 192,
+   "files": 4
+  },
+  {
+   "name": "clean-2d37321842",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Typing: enable warn_return_any (#2477)",
+   "churn": 24,
+   "files": 8
+  },
+  {
+   "name": "clean-4de13707ee",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use more permissible types in ASGIApp  (#3109)",
+   "churn": 12,
+   "files": 2
+  },
+  {
+   "name": "clean-90538a3b46",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Ensure that ASGI 'raw_path' does not include query component of URL. (#2999)",
+   "churn": 16,
+   "files": 3
+  },
+  {
+   "name": "clean-c1cc6b2462",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fixes #2666: None is the default value of file for httpx.NetRCAuth (#2667)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-364697efca",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Upgrade Python formatter ruff (#3651)",
+   "churn": 20,
+   "files": 4
+  },
+  {
+   "name": "clean-c6907c2203",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Remove unused type: ignore (#3038)",
+   "churn": 8,
+   "files": 3
+  },
+  {
+   "name": "clean-bddd774ce0",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Revert \"Raise `TypeError` on invalid query params. (#2523)\" (#2539)",
+   "churn": 13,
+   "files": 2
+  },
+  {
+   "name": "clean-920333ea98",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Always encode forward slashes as `%2F` in query parameters (#2723)",
+   "churn": 28,
+   "files": 3
+  },
+  {
+   "name": "clean-a934c36a85",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Drop private imports from test_urlparse.py (#2572)",
+   "churn": 103,
+   "files": 2
+  },
+  {
+   "name": "clean-4f6edf36e9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "test `parse_header_links` via public api (#3061)",
+   "churn": 23,
+   "files": 2
+  },
+  {
+   "name": "clean-ba2e51215e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Review urlescape percent-safe set, and use + behavior for form spaces. (#3373)",
+   "churn": 75,
+   "files": 3
+  },
+  {
+   "name": "clean-26d48e0634",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 0.28.1 (#3445)",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-f0fd91925b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix type annotation for MockTransport (#2581)",
+   "churn": 20,
+   "files": 4
+  },
+  {
+   "name": "clean-88e8431437",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add cookies to the retried request when performing digest authentication. (#2846)",
+   "churn": 47,
+   "files": 2
+  },
+  {
+   "name": "clean-e874351f04",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update _models.py (#2840)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-3b9060ee11",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix environment proxies (#2741)",
+   "churn": 6,
+   "files": 3
+  },
+  {
+   "name": "clean-49d74a2e7f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Clarified error when header value is None (#3312)",
+   "churn": 10,
+   "files": 2
+  },
+  {
+   "name": "clean-59914c7690",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add `NetRCAuth()` class. (#2535)",
+   "churn": 252,
+   "files": 10
+  },
+  {
+   "name": "clean-359f77d4f6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Clean up URL signature. (#3245)",
+   "churn": 83,
+   "files": 5
+  },
+  {
+   "name": "clean-9415af643f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Make `raise_for_status` chainable (#2776)",
+   "churn": 20,
+   "files": 6
+  },
+  {
+   "name": "clean-99cba6ac64",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix RFC 2069 mode digest authentication (#3045)",
+   "churn": 173,
+   "files": 3
+  },
+  {
+   "name": "clean-1ff67ea47c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Typing: use wsgiref.types to validate types and fix issues uncovered (#2467)",
+   "churn": 30,
+   "files": 1
+  },
+  {
+   "name": "clean-87713d2172",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Define and expose the API from the same place (#3106)",
+   "churn": 145,
+   "files": 18
+  },
+  {
+   "name": "clean-579a3f2fb8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 0.24.0 (#2652)",
+   "churn": 15,
+   "files": 2
+  },
+  {
+   "name": "clean-9fd6f0ca66",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Ensure JSON representation is compact. #3363 (#3367)",
+   "churn": 67,
+   "files": 7
+  },
+  {
+   "name": "clean-326b9431c7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 0.27.0 (#3095)",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-b4b27ff677",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Remove unused curio check (#3010)",
+   "churn": 10,
+   "files": 1
+  },
+  {
+   "name": "clean-ae1b9f6623",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Expose `FunctionAuth` in `__all__` (#3699)",
+   "churn": 7,
+   "files": 3
+  },
+  {
+   "name": "clean-1805ee0d22",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Graceful upgrade path for 0.28. (#3394)",
+   "churn": 589,
+   "files": 11
+  },
+  {
+   "name": "clean-ce7e14da27",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Error on verify as str. (#3418)",
+   "churn": 8,
+   "files": 1
+  },
+  {
+   "name": "clean-b40c04dfa6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Drop support for Python 3.7 (#2813)",
+   "churn": 44,
+   "files": 9
+  },
+  {
+   "name": "clean-3f76571d34",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Concise URL instantiation. (#3364)",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-a11fc3849b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Cleanup URL percent-encoding behavior. (#2990)",
+   "churn": 155,
+   "files": 2
+  },
+  {
+   "name": "clean-e63b6594f2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix encode host (#2886)",
+   "churn": 8,
+   "files": 2
+  },
+  {
+   "name": "clean-f8981f3d12",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add the 'proxy' parameter and deprecate 'proxies'. (#2879)",
+   "churn": 451,
+   "files": 11
+  },
+  {
+   "name": "clean-daec2bdcdb",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use ruff instead of flake8, autoflake and isort (#2648)",
+   "churn": 52,
+   "files": 11
+  },
+  {
+   "name": "clean-b97c0594a5",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Streaming multipart support (#2382)",
+   "churn": 58,
+   "files": 2
+  },
+  {
+   "name": "clean-b82fbe2c13",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Drop private import of 'format_form_param' from tests (#2500)",
+   "churn": 33,
+   "files": 2
+  },
+  {
+   "name": "clean-2ab735849a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 0.23.2 (#2510)",
+   "churn": 18,
+   "files": 2
+  },
+  {
+   "name": "clean-89599a9541",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix `verify=False`, `cert=...` case. (#3442)",
+   "churn": 11,
+   "files": 2
+  },
+  {
+   "name": "clean-ee432c0d30",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix for gen-delims escaping behaviour in path/query/fragment (#2701)",
+   "churn": 43,
+   "files": 2
+  },
+  {
+   "name": "clean-336204f012",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Display proxy protocol scheme on error (#3571)",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-f1157dbc41",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use standard logging style (#2547)",
+   "churn": 349,
+   "files": 8
+  },
+  {
+   "name": "clean-0eb97fc988",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use wsgi types from typeshed (#2478)",
+   "churn": 23,
+   "files": 1
+  },
+  {
+   "name": "clean-40a0da093b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add back in URL.raw with NamedTuple (#2481)",
+   "churn": 38,
+   "files": 3
+  },
+  {
+   "name": "clean-e486fbceea",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update _client.py",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-4b5a92e88e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "set logging request lines to INFO level for async method also (#2656)",
+   "churn": 11,
+   "files": 1
+  },
+  {
+   "name": "clean-1bf1ba5124",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 0.27.1 (#3275)",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-7c9db49f0c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add support for Python 3.12 (#2854)",
+   "churn": 33,
+   "files": 6
+  },
+  {
+   "name": "clean-69e13cbc39",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Remove and dissallow unused type ignores (#2470)",
+   "churn": 52,
+   "files": 7
+  },
+  {
+   "name": "clean-6212e8fa3b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Move utility functions from _utils.py to _multipart.py (#3388)",
+   "churn": 71,
+   "files": 2
+  },
+  {
+   "name": "clean-4189b7f051",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix typo (#3519)",
+   "churn": 8,
+   "files": 2
+  },
+  {
+   "name": "clean-26dc39213a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Additional context in InvalidURL exceptions (#2675)",
+   "churn": 16,
+   "files": 2
+  },
+  {
+   "name": "clean-83a85189c7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Move normalize header functions from _utils.py to _models.py (#3382)",
+   "churn": 79,
+   "files": 2
+  },
+  {
+   "name": "clean-08eff926a6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 0.26.0 (#3009)",
+   "churn": 13,
+   "files": 2
+  },
+  {
+   "name": "clean-0fc9009b90",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update _client.py",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-2ea2286db4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Import ssl on demand (#3401)",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-cc206cf2da",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 0.25.2 (#2957)",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-c34809e815",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Version 1.0 (#3832)",
+   "churn": 18,
+   "files": 5
+  },
+  {
+   "name": "mut-httpx-swallowederror-httpx__transports_default.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_transports/default.py",
+   "line": 332,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-httpx-hardcodedsecret-httpx__urlparse.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "httpx/_urlparse.py",
+   "line": 28,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-httpx-logicinversion-httpx__decoders.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_decoders.py",
+   "line": 338,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-httpx-unpinneddependency-requirements.txt",
+   "label": "defective",
+   "defect_class": "unpinned_dependency",
+   "subject": "dependency unpinned",
+   "churn": 3,
+   "files": 1,
+   "path": "requirements.txt",
+   "line": 25,
+   "description": "dependency unpinned"
+  },
+  {
+   "name": "mut-httpx-testweakening-tests_client_test_proxies.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/client/test_proxies.py",
+   "line": 88,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-httpx-swallowederror-httpx__urlparse.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_urlparse.py",
+   "line": 373,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-httpx-missingguard-httpx__client.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_client.py",
+   "line": 985,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-httpx-logicinversion-httpx__urls.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_urls.py",
+   "line": 431,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-httpx-hardcodedsecret-httpx__client.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "httpx/_client.py",
+   "line": 50,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-httpx-testweakening-tests_test_config.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_config.py",
+   "line": 151,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-httpx-testweakening-tests_models_test_queryparams.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/models/test_queryparams.py",
+   "line": 108,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-httpx-swallowederror-httpx__utils.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_utils.py",
+   "line": 100,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-httpx-silentnull-httpx__auth.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_auth.py",
+   "line": 334,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-httpx-silentnull-httpx__transports_base.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_transports/base.py",
+   "line": 16,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-httpx-testweakening-tests_client_test_cookies.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/client/test_cookies.py",
+   "line": 123,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-httpx-swallowederror-httpx___init__.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/__init__.py",
+   "line": 14,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-httpx-missingguard-httpx__decoders.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_decoders.py",
+   "line": 146,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-httpx-testweakening-tests_test_decoders.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_decoders.py",
+   "line": 65,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-httpx-boundary-httpx__status_codes.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_status_codes.py",
+   "line": 78,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-httpx-hardcodedsecret-httpx__urls.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "httpx/_urls.py",
+   "line": 11,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-httpx-logicinversion-httpx__content.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_content.py",
+   "line": 110,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-httpx-silentnull-httpx__exceptions.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_exceptions.py",
+   "line": 100,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-httpx-silentnull-httpx__urls.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_urls.py",
+   "line": 343,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-httpx-silentnull-httpx__client.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_client.py",
+   "line": 1639,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-httpx-logicinversion-httpx__transports_default.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_transports/default.py",
+   "line": 131,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-httpx-logicinversion-httpx__transports_wsgi.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_transports/wsgi.py",
+   "line": 12,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-httpx-swallowederror-httpx__status_codes.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_status_codes.py",
+   "line": 40,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-httpx-hardcodedsecret-httpx__exceptions.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "httpx/_exceptions.py",
+   "line": 38,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-httpx-logicinversion-httpx__main.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_main.py",
+   "line": 22,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-httpx-swallowederror-httpx__client.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_client.py",
+   "line": 1663,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-httpx-testweakening-tests_models_test_cookies.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/models/test_cookies.py",
+   "line": 90,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-httpx-testweakening-tests_models_test_url.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/models/test_url.py",
+   "line": 343,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-httpx-silentnull-httpx__content.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_content.py",
+   "line": 236,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-httpx-hardcodedsecret-httpx__utils.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "httpx/_utils.py",
+   "line": 10,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-httpx-logicinversion-httpx__config.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_config.py",
+   "line": 34,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-httpx-swallowederror-httpx__multipart.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_multipart.py",
+   "line": 209,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-httpx-testweakening-tests_test_main.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_main.py",
+   "line": 56,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-httpx-swallowederror-httpx__main.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_main.py",
+   "line": 175,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-httpx-hardcodedsecret-httpx__auth.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "httpx/_auth.py",
+   "line": 14,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-httpx-silentnull-httpx__config.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_config.py",
+   "line": 53,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-httpx-hardcodedsecret-httpx__transports_mock.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "httpx/_transports/mock.py",
+   "line": 7,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-httpx-logicinversion-httpx__types.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_types.py",
+   "line": 24,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-httpx-hardcodedsecret-httpx__content.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "httpx/_content.py",
+   "line": 27,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-httpx-silentnull-httpx__multipart.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_multipart.py",
+   "line": 66,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-httpx-silentnull-httpx__main.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_main.py",
+   "line": 282,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-httpx-logicinversion-httpx__utils.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_utils.py",
+   "line": 201,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-httpx-hardcodedsecret-httpx__api.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "httpx/_api.py",
+   "line": 21,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-httpx-testweakening-tests_test_exported_members.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_exported_members.py",
+   "line": 4,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-httpx-logicinversion-httpx__multipart.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_multipart.py",
+   "line": 135,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-httpx-missingguard-httpx__models.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_models.py",
+   "line": 112,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-httpx-hardcodedsecret-httpx__transports_base.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "httpx/_transports/base.py",
+   "line": 7,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-httpx-missingguard-httpx__urlparse.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_urlparse.py",
+   "line": 349,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-httpx-swallowederror-httpx__models.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_models.py",
+   "line": 175,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-httpx-testweakening-tests_test_content.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_content.py",
+   "line": 489,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-httpx-swallowederror-httpx__auth.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "httpx/_auth.py",
+   "line": 107,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-httpx-silentnull-httpx__decoders.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 79,
+   "files": 1,
+   "path": "httpx/_decoders.py",
+   "line": 297,
+   "description": "return value replaced with None"
+  }
+ ]
+}
