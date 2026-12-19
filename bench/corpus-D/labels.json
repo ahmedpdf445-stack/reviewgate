@@ -1,0 +1,1729 @@
+{
+ "repos": [
+  "/home/sandbox/src/click"
+ ],
+ "seed": 97,
+ "clean": 120,
+ "defective": 69,
+ "items": [
+  {
+   "name": "clean-a09c1c655e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix: show custom error message in prompt with hide_input=True",
+   "churn": 74,
+   "files": 3
+  },
+  {
+   "name": "clean-71f2bafa54",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Strip all ANSI sequences",
+   "churn": 256,
+   "files": 5
+  },
+  {
+   "name": "clean-32ae2acd34",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "choice shell autocompletion to use normalize_choice()",
+   "churn": 8,
+   "files": 3
+  },
+  {
+   "name": "clean-f316d5cb3a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Land the progress bar on its final position",
+   "churn": 43,
+   "files": 3
+  },
+  {
+   "name": "clean-a1d87858ab",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add support of `pathlib.Path` to `edit`",
+   "churn": 58,
+   "files": 5
+  },
+  {
+   "name": "clean-d5da63588c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add type annotations for instance attributes in `click.core`",
+   "churn": 164,
+   "files": 1
+  },
+  {
+   "name": "clean-7996a89c5a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Help pages no longer break a line within a hyphenated word",
+   "churn": 315,
+   "files": 6
+  },
+  {
+   "name": "clean-7d05a59b9d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix get_parameter_source() during type conversion and eager callbacks",
+   "churn": 201,
+   "files": 4
+  },
+  {
+   "name": "clean-bb0cd175d5",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Static typing improvements in `click.shell_completion`",
+   "churn": 56,
+   "files": 1
+  },
+  {
+   "name": "clean-c4dd0cd968",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Stop passing a deprecated command's help text through `gettext`",
+   "churn": 26,
+   "files": 3
+  },
+  {
+   "name": "clean-748a34d01e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "optimize split_arg_string with extend(...) instead of a for loop system.",
+   "churn": 3,
+   "files": 1
+  },
+  {
+   "name": "clean-d77c32b287",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Move parser to _parser.",
+   "churn": 6,
+   "files": 4
+  },
+  {
+   "name": "clean-ea76281c3f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add type annotations for instance attributes in `shell_completion`",
+   "churn": 17,
+   "files": 1
+  },
+  {
+   "name": "clean-becbde5cf4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "pager doesn't close std streams",
+   "churn": 50,
+   "files": 4
+  },
+  {
+   "name": "clean-0ba0f95896",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Factor into _scan_tokens.",
+   "churn": 412,
+   "files": 1
+  },
+  {
+   "name": "clean-90a2973f85",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add `context_settings` parameter to `CliRunner.invoke`",
+   "churn": 218,
+   "files": 5
+  },
+  {
+   "name": "clean-05f6fd0df4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Always return a help record for an `Argument`",
+   "churn": 37,
+   "files": 3
+  },
+  {
+   "name": "clean-745464765a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "remove colorama",
+   "churn": 121,
+   "files": 10
+  },
+  {
+   "name": "clean-bc32a92cd2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Refactor pager stream handling; drop text/binary branching",
+   "churn": 193,
+   "files": 5
+  },
+  {
+   "name": "clean-27b3ee2633",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add built-in PowerShell shell completion support",
+   "churn": 158,
+   "files": 4
+  },
+  {
+   "name": "clean-73e1550065",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix sentinel typing and its uses in parser (#3396)",
+   "churn": 33,
+   "files": 3
+  },
+  {
+   "name": "clean-7a0a3447f6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Mark clearly functions private status. Deprecated Python 2 utilities.",
+   "churn": 177,
+   "files": 13
+  },
+  {
+   "name": "clean-0585f456ba",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "`click.prompt` typing clarifications / improvements",
+   "churn": 130,
+   "files": 6
+  },
+  {
+   "name": "clean-9016a2b676",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Factor command parser into function. Unwind circular imports a bit.",
+   "churn": 720,
+   "files": 5
+  },
+  {
+   "name": "clean-c2ed41490b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Deprecate `isolated_filesystem` and document its limits",
+   "churn": 456,
+   "files": 10
+  },
+  {
+   "name": "clean-aef225df47",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add type annotations for instance attributes in `formatting`",
+   "churn": 17,
+   "files": 1
+  },
+  {
+   "name": "clean-bec59289d8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix `package_name` resolution when top-level module differs from distribution name",
+   "churn": 121,
+   "files": 3
+  },
+  {
+   "name": "clean-8ee83ddbf5",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Revert \"Deprecate `isolated_filesystem` and document its limits\"",
+   "churn": 457,
+   "files": 9
+  },
+  {
+   "name": "clean-279ce7b016",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add type annotations for instance attributes in `utils`",
+   "churn": 16,
+   "files": 1
+  },
+  {
+   "name": "clean-1ac08db953",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix ruff E501 line-too-long in PowerShell template",
+   "churn": 8,
+   "files": 1
+  },
+  {
+   "name": "clean-c3535905c7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix broken fish completion and multiline help string",
+   "churn": 79,
+   "files": 2
+  },
+  {
+   "name": "clean-a3321c9ca1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Implement Unix line endings for shell completion output to ensure compatibility with Windows (#3277)",
+   "churn": 22,
+   "files": 3
+  },
+  {
+   "name": "clean-d036881798",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Revert \"Deprecate a parameter name that is not a Python identifier\"",
+   "churn": 812,
+   "files": 6
+  },
+  {
+   "name": "clean-1f9cd54f68",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Close the pager temp file before unlinking it",
+   "churn": 72,
+   "files": 3
+  },
+  {
+   "name": "clean-13f075c4bd",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Update documentation following Colorama removal",
+   "churn": 15,
+   "files": 3
+  },
+  {
+   "name": "clean-f58ca3e814",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix `copy`, `deepcopy` and `pickle` of `Sentinel` members",
+   "churn": 60,
+   "files": 3
+  },
+  {
+   "name": "clean-ddede2147c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "`Parameter` typing improvements (#2805)",
+   "churn": 90,
+   "files": 4
+  },
+  {
+   "name": "clean-047adef258",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Preserve declaration order of help option names",
+   "churn": 67,
+   "files": 3
+  },
+  {
+   "name": "clean-fbdd434028",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Deprecate `isolated_filesystem` and document its limits",
+   "churn": 457,
+   "files": 9
+  },
+  {
+   "name": "clean-271effb3d9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add `Option.get_help_spec` to return the option's help left part",
+   "churn": 46,
+   "files": 3
+  },
+  {
+   "name": "clean-762c97eef7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix double-bracketing of choices in synopsis",
+   "churn": 49,
+   "files": 3
+  },
+  {
+   "name": "clean-831c8f0948",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add NoSuchCommand exception with suggestions for misspelled commands (#3228)",
+   "churn": 108,
+   "files": 7
+  },
+  {
+   "name": "clean-e2bddbc801",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Deprecate a parameter name that is not a Python identifier",
+   "churn": 812,
+   "files": 6
+  },
+  {
+   "name": "clean-f67c2bb6c2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix short help abbreviation",
+   "churn": 83,
+   "files": 3
+  },
+  {
+   "name": "clean-7eb57cff7c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix pager test race by raising before yield",
+   "churn": 87,
+   "files": 4
+  },
+  {
+   "name": "clean-19fd4d6e18",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix: Ensure fish completion handles multiline help strings correctly (#3126)",
+   "churn": 79,
+   "files": 4
+  },
+  {
+   "name": "clean-4b302e62fd",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Remove BaseCommand, MultiCommand, get_binary_stream, get_text_stream.",
+   "churn": 166,
+   "files": 8
+  },
+  {
+   "name": "clean-9207bdc073",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add type annotations for instance attributes in `exceptions`",
+   "churn": 53,
+   "files": 1
+  },
+  {
+   "name": "clean-4d3db84b25",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "handle empty bytes in echo",
+   "churn": 23,
+   "files": 3
+  },
+  {
+   "name": "clean-c040135a74",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Deduplicate deprecated label translation",
+   "churn": 62,
+   "files": 2
+  },
+  {
+   "name": "clean-0551bf5358",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix `HelpFormatter.write_usage` producing spurious characters",
+   "churn": 128,
+   "files": 3
+  },
+  {
+   "name": "clean-d2e4a42ff4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Extract `_guess_type` from `convert_type` and add overloads (#3372)",
+   "churn": 103,
+   "files": 1
+  },
+  {
+   "name": "clean-c6bf75fa74",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fixes windows specific error regarding spaces in filepaths for open_url.",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-fc41aa1d0b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Apply class-body annotations to `KeepOpenFile` for consistency",
+   "churn": 4,
+   "files": 1
+  },
+  {
+   "name": "clean-fc6c7c47ed",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "`FuncParamType` should use `ValueError` message in `self.fail()` (#3211)",
+   "churn": 36,
+   "files": 3
+  },
+  {
+   "name": "clean-6f85d26dcd",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Do not trigger a `BytesWarning` under `python -bb`",
+   "churn": 28,
+   "files": 2
+  },
+  {
+   "name": "clean-bff780ff9d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix layout, align full version",
+   "churn": 5,
+   "files": 1
+  },
+  {
+   "name": "clean-b55b5e23b1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Remove more deprecated functionality",
+   "churn": 230,
+   "files": 11
+  },
+  {
+   "name": "clean-50b6889be9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Rip out old parser.",
+   "churn": 739,
+   "files": 8
+  },
+  {
+   "name": "clean-9f9b149ea3",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add `@custom_version_option`, freeze `@version_option`",
+   "churn": 84,
+   "files": 5
+  },
+  {
+   "name": "clean-ce57b87ac4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add FAQ entry about `edit()` returning immediately",
+   "churn": 32,
+   "files": 2
+  },
+  {
+   "name": "clean-a2ac5839f2",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Open the pager temp file in text mode",
+   "churn": 78,
+   "files": 3
+  },
+  {
+   "name": "clean-c5cced7b30",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix: `_termui_impl.open_url()` \u2014 'start' on Windows is a cmd built-in, not an executable (#3186)",
+   "churn": 22,
+   "files": 2
+  },
+  {
+   "name": "clean-0f4738df88",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix docs and changelog",
+   "churn": 54,
+   "files": 11
+  },
+  {
+   "name": "clean-b90faad178",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Deprecate a parameter name that Click 9.0 will refuse or lower case",
+   "churn": 876,
+   "files": 6
+  },
+  {
+   "name": "clean-c4a6b57bb8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "type-hint out varibale",
+   "churn": 2,
+   "files": 1
+  },
+  {
+   "name": "clean-af64958a28",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Rebase changes for parser on main.",
+   "churn": 518,
+   "files": 7
+  },
+  {
+   "name": "clean-d946074a8f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Rewrite `_wrap_chunks` in `TextWrapper` to be ANSI-aware",
+   "churn": 216,
+   "files": 4
+  },
+  {
+   "name": "clean-0baa8db077",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Document ctx.params bypass with test and doc",
+   "churn": 49,
+   "files": 4
+  },
+  {
+   "name": "clean-82f377c547",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix deprecated label formatting",
+   "churn": 37,
+   "files": 4
+  },
+  {
+   "name": "clean-1aa2d53d63",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Redesigned tests and get_pager_file branching to be more clear and not set color unknowingly.",
+   "churn": 229,
+   "files": 2
+  },
+  {
+   "name": "clean-07c909f23f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Validate style() color arguments, fix explicit black color argument",
+   "churn": 103,
+   "files": 3
+  },
+  {
+   "name": "clean-c12397bcc0",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Convert _build_opt_tables to static method.",
+   "churn": 3,
+   "files": 1
+  },
+  {
+   "name": "clean-5fa30a1722",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Unwind factor into own function due to circular imports.",
+   "churn": 695,
+   "files": 2
+  },
+  {
+   "name": "clean-94f17e276f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Remove unused bindings and constants from `_winconsole`",
+   "churn": 5,
+   "files": 1
+  },
+  {
+   "name": "clean-9c41f46a40",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix changelog and version admonitions",
+   "churn": 47,
+   "files": 9
+  },
+  {
+   "name": "clean-77bd81f3f0",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "`types`: fix variance issues and improve type coverage",
+   "churn": 198,
+   "files": 1
+  },
+  {
+   "name": "clean-e39679ab8d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add type annotations for instance attributes in `testing`",
+   "churn": 63,
+   "files": 1
+  },
+  {
+   "name": "clean-ddf20d0673",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add changelog entry, fix admonition and add test",
+   "churn": 20,
+   "files": 3
+  },
+  {
+   "name": "clean-8847720881",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use `t.Self` and `catch_warnings()` filter arguments",
+   "churn": 23,
+   "files": 7
+  },
+  {
+   "name": "clean-e08755d078",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Factor build opt tables into method.",
+   "churn": 129,
+   "files": 1
+  },
+  {
+   "name": "clean-34e513b402",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Drop `Sentinel.__copy__` and `__deepcopy__`, test its `object()` values",
+   "churn": 19,
+   "files": 3
+  },
+  {
+   "name": "clean-399919f740",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Support incremental output in the pager",
+   "churn": 45,
+   "files": 3
+  },
+  {
+   "name": "clean-665736bc85",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Mark commands as optional in the synopsis",
+   "churn": 73,
+   "files": 5
+  },
+  {
+   "name": "clean-405a5481e4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Move common `help` argument from `Option` and `Argument` to `Parameter`",
+   "churn": 92,
+   "files": 3
+  },
+  {
+   "name": "clean-23c6b93077",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Remove parser deprecations. Make split_arg_string public.",
+   "churn": 50,
+   "files": 7
+  },
+  {
+   "name": "clean-c53d3732b9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix `show_envvar` output for a sequence or an empty `envvar`",
+   "churn": 64,
+   "files": 3
+  },
+  {
+   "name": "clean-3a3e0350b6",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Split string values from `default_map` for multi-value parameters",
+   "churn": 75,
+   "files": 5
+  },
+  {
+   "name": "clean-051bb0f30b",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Do not let the GC close a borrowed `stdout`",
+   "churn": 139,
+   "files": 4
+  },
+  {
+   "name": "clean-051725fa7e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add tests to deprecations. Better deprecate streams.",
+   "churn": 73,
+   "files": 5
+  },
+  {
+   "name": "clean-22177f857a",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "`path_type` narrows the converted value's type for `convert` and `prompt`",
+   "churn": 84,
+   "files": 4
+  },
+  {
+   "name": "clean-f8c5a8efc1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Print `\\x04` and `\\x1a` input bytes as `^D` and `^Z` in `CliRunner`",
+   "churn": 118,
+   "files": 4
+  },
+  {
+   "name": "clean-a6256bfb59",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Forwards all user's parameters set in `PAGER`",
+   "churn": 239,
+   "files": 3
+  },
+  {
+   "name": "clean-f25f697a43",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "List every argument in the `Positional arguments` help section",
+   "churn": 108,
+   "files": 5
+  },
+  {
+   "name": "clean-9835b0f761",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Resolve the pager command once, in `_pager_contextmanager`",
+   "churn": 151,
+   "files": 1
+  },
+  {
+   "name": "clean-7e2545f4d9",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix name clash after normalization such that name becomes unreachable",
+   "churn": 120,
+   "files": 3
+  },
+  {
+   "name": "clean-b7e5fd4cc7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix broken fish completion and multiline help string",
+   "churn": 79,
+   "files": 2
+  },
+  {
+   "name": "clean-93ba0075f4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Strip ANSI from `confirm()` and `prompt()` when the stream don't support them",
+   "churn": 68,
+   "files": 3
+  },
+  {
+   "name": "clean-3495fba163",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Warn when an argument name collide with other parameters",
+   "churn": 176,
+   "files": 6
+  },
+  {
+   "name": "clean-9a2d169fcf",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix generic typed dict `TypeError` on Python 3.10",
+   "churn": 51,
+   "files": 1
+  },
+  {
+   "name": "clean-733b6f7c94",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Make parse args private.",
+   "churn": 3,
+   "files": 1
+  },
+  {
+   "name": "clean-1ef22c0d2d",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Move methods to invocation order.",
+   "churn": 142,
+   "files": 1
+  },
+  {
+   "name": "clean-2468b70997",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix readline backspace/line-wrapping on linux (#2969)",
+   "churn": 95,
+   "files": 3
+  },
+  {
+   "name": "clean-fc518e4121",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix race condition on `KeyboardInterrupt` arriving in `Command.main()`",
+   "churn": 310,
+   "files": 4
+  },
+  {
+   "name": "clean-c69643b60c",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add file-like pager: `click.get_pager_file()` (#1572)",
+   "churn": 212,
+   "files": 7
+  },
+  {
+   "name": "clean-d15f3c23a1",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "fix: Skip flaky pager test on macOS with free-threaded Python 3.14t",
+   "churn": 6,
+   "files": 2
+  },
+  {
+   "name": "clean-5b9630f50f",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Localisation of more strings (#2902)",
+   "churn": 86,
+   "files": 9
+  },
+  {
+   "name": "clean-4e32cda76e",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Use dataclass for tables.",
+   "churn": 68,
+   "files": 2
+  },
+  {
+   "name": "clean-dbdae17087",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Fix documentation",
+   "churn": 4,
+   "files": 2
+  },
+  {
+   "name": "clean-684b3f5b51",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add help parameter to arguments",
+   "churn": 191,
+   "files": 6
+  },
+  {
+   "name": "clean-7a81527cb4",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Apply patches, add tests, fix typos to get branch to mergeable state",
+   "churn": 585,
+   "files": 12
+  },
+  {
+   "name": "clean-88b8e313f7",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "platform-dependent `testing.CaptureMode` type alias",
+   "churn": 5,
+   "files": 1
+  },
+  {
+   "name": "clean-0fde8db332",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Factor out assign_args.",
+   "churn": 106,
+   "files": 2
+  },
+  {
+   "name": "clean-ad39d749be",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add `capture` parameter to `CliRunner` and revert default-mode `fileno` exposure",
+   "churn": 489,
+   "files": 4
+  },
+  {
+   "name": "clean-2fdde68324",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Cleanup #3126",
+   "churn": 21,
+   "files": 3
+  },
+  {
+   "name": "clean-61bdc2ae81",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Implement a regex-based solution to hide hidden input",
+   "churn": 183,
+   "files": 2
+  },
+  {
+   "name": "clean-3b16957cba",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Make `prompt`/`ParamType` typing work without runtime `typing_extensions`",
+   "churn": 235,
+   "files": 9
+  },
+  {
+   "name": "clean-0039359443",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add missing space between option help text and deprecation label (#3423)",
+   "churn": 6,
+   "files": 1
+  },
+  {
+   "name": "clean-8f300853dc",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Streamline option flag management",
+   "churn": 394,
+   "files": 2
+  },
+  {
+   "name": "clean-9f0bcdf0d8",
+   "label": "clean",
+   "defect_class": null,
+   "subject": "Add `Parameter.spec` and deprecate `human_readable_name`",
+   "churn": 292,
+   "files": 7
+  },
+  {
+   "name": "mut-click-boundary-src_click_termui.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/termui.py",
+   "line": 624,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-click-debugresidue-src_click_decorators.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/decorators.py",
+   "line": 60,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-click-hardcodedsecret-src_click__utils.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/_utils.py",
+   "line": 5,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-click-missingguard-src_click__winconsole.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/_winconsole.py",
+   "line": 129,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-click-swallowederror-src_click__compat.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/_compat.py",
+   "line": 75,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-click-testweakening-tests_test_utils_test_sentinel.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_utils/test_sentinel.py",
+   "line": 77,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-click-swallowederror-src_click_globals.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/globals.py",
+   "line": 35,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-click-hardcodedsecret-src_click_shell_completion.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/shell_completion.py",
+   "line": 17,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-click-missingguard-src_click_core.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/core.py",
+   "line": 3254,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-click-missingguard-src_click_formatting.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/formatting.py",
+   "line": 80,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-click-silentnull-src_click_types.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/types.py",
+   "line": 1338,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-click-boundary-src_click__textwrap.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/_textwrap.py",
+   "line": 38,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-click-logicinversion-src_click_shell_completion.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/shell_completion.py",
+   "line": 784,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-click-swallowederror-src_click_decorators.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/decorators.py",
+   "line": 220,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-click-hardcodedsecret-src_click_formatting.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/formatting.py",
+   "line": 9,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-click-silentnull-src_click_formatting.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/formatting.py",
+   "line": 81,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-click-testweakening-tests_test_shell_completion.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_shell_completion.py",
+   "line": 220,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-click-logicinversion-src_click__compat.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/_compat.py",
+   "line": 342,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-click-testweakening-tests_test_options.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_options.py",
+   "line": 2986,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-click-silentnull-src_click__base_utils.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/_base_utils.py",
+   "line": 14,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-click-missingguard-src_click_exceptions.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/exceptions.py",
+   "line": 263,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-click-silentnull-src_click_globals.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/globals.py",
+   "line": 36,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-click-silentnull-src_click__winconsole.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/_winconsole.py",
+   "line": 154,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-click-logicinversion-src_click_formatting.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/formatting.py",
+   "line": 111,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-click-debugresidue-src_click_types.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/types.py",
+   "line": 530,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-click-silentnull-src_click_termui.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/termui.py",
+   "line": 619,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-click-missingguard-src_click_types.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/types.py",
+   "line": 1303,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-click-logicinversion-src_click__textwrap.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/_textwrap.py",
+   "line": 38,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-click-boundary-src_click_types.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/types.py",
+   "line": 698,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-click-testweakening-tests_test_custom_classes.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_custom_classes.py",
+   "line": 68,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-click-logicinversion-src_click_globals.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/globals.py",
+   "line": 6,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-click-swallowederror-src_click_utils.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/utils.py",
+   "line": 155,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-click-silentnull-src_click__textwrap.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/_textwrap.py",
+   "line": 102,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-click-swallowederror-src_click__textwrap.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/_textwrap.py",
+   "line": 85,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-click-missingguard-src_click_globals.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/globals.py",
+   "line": 38,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-click-hardcodedsecret-src_click__base_utils.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/_base_utils.py",
+   "line": 5,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-click-testweakening-tests_test_utils_test_KeepOpenFile.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_utils/test_KeepOpenFile.py",
+   "line": 4,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-click-testweakening-tests_test_types_test_convert_type.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_types/test_convert_type.py",
+   "line": 25,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-click-boundary-src_click_formatting.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/formatting.py",
+   "line": 264,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-click-swallowederror-src_click_termui.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/termui.py",
+   "line": 271,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-click-swallowederror-src_click_core.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/core.py",
+   "line": 1995,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-click-silentnull-src_click_exceptions.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/exceptions.py",
+   "line": 55,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-click-debugresidue-src_click_core.py",
+   "label": "defective",
+   "defect_class": "debug_residue",
+   "subject": "print() left in production path",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/core.py",
+   "line": 643,
+   "description": "print() left in production path"
+  },
+  {
+   "name": "mut-click-logicinversion-src_click_types.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/types.py",
+   "line": 22,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-click-logicinversion-src_click_exceptions.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/exceptions.py",
+   "line": 200,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-click-hardcodedsecret-src_click___init__.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/__init__.py",
+   "line": 75,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-click-testweakening-tests_test_normalization.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_normalization.py",
+   "line": 20,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-click-logicinversion-src_click_decorators.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/decorators.py",
+   "line": 506,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-click-testweakening-tests_test_utils_test_style.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_utils/test_style.py",
+   "line": 141,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-click-testweakening-tests_test_utils_test_make_default_short_help.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_utils/test_make_default_short_help.py",
+   "line": 55,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-click-silentnull-src_click__utils.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/_utils.py",
+   "line": 19,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-click-swallowederror-src_click_types.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/types.py",
+   "line": 583,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-click-hardcodedsecret-src_click_termui.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/termui.py",
+   "line": 26,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-click-missingguard-src_click_termui.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/termui.py",
+   "line": 277,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-click-silentnull-src_click_utils.py",
+   "label": "defective",
+   "defect_class": "silent_null",
+   "subject": "return value replaced with None",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/utils.py",
+   "line": 473,
+   "description": "return value replaced with None"
+  },
+  {
+   "name": "mut-click-testweakening-tests_test_types_test_FuncParamType.py",
+   "label": "defective",
+   "defect_class": "test_weakening",
+   "subject": "test marked skip",
+   "churn": 2,
+   "files": 1,
+   "path": "tests/test_types/test_FuncParamType.py",
+   "line": 13,
+   "description": "test marked skip"
+  },
+  {
+   "name": "mut-click-missingguard-src_click__compat.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/_compat.py",
+   "line": 396,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-click-logicinversion-src_click___init__.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/__init__.py",
+   "line": 80,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-click-swallowederror-src_click_shell_completion.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/shell_completion.py",
+   "line": 436,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-click-logicinversion-src_click_termui.py",
+   "label": "defective",
+   "defect_class": "logic_inversion",
+   "subject": "if-condition inverted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/termui.py",
+   "line": 247,
+   "description": "if-condition inverted"
+  },
+  {
+   "name": "mut-click-hardcodedsecret-src_click__textwrap.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/_textwrap.py",
+   "line": 8,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-click-swallowederror-src_click_formatting.py",
+   "label": "defective",
+   "defect_class": "swallowed_error",
+   "subject": "broad except with pass added",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/formatting.py",
+   "line": 301,
+   "description": "broad except with pass added"
+  },
+  {
+   "name": "mut-click-boundary-src_click__termui_impl.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/_termui_impl.py",
+   "line": 306,
+   "description": "< changed to <="
+  },
+  {
+   "name": "mut-click-missingguard-src_click_utils.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/utils.py",
+   "line": 69,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-click-hardcodedsecret-src_click__winconsole.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/_winconsole.py",
+   "line": 39,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-click-hardcodedsecret-src_click_utils.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/utils.py",
+   "line": 22,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-click-hardcodedsecret-src_click__compat.py",
+   "label": "defective",
+   "defect_class": "hardcoded_secret",
+   "subject": "credential literal added",
+   "churn": 2,
+   "files": 1,
+   "path": "src/click/_compat.py",
+   "line": 12,
+   "description": "credential literal added"
+  },
+  {
+   "name": "mut-click-missingguard-src_click_shell_completion.py",
+   "label": "defective",
+   "defect_class": "missing_guard",
+   "subject": "guard clause deleted",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/shell_completion.py",
+   "line": 662,
+   "description": "guard clause deleted"
+  },
+  {
+   "name": "mut-click-boundary-src_click_utils.py",
+   "label": "defective",
+   "defect_class": "boundary",
+   "subject": "< changed to <=",
+   "churn": 3,
+   "files": 1,
+   "path": "src/click/utils.py",
+   "line": 84,
+   "description": "< changed to <="
+  }
+ ]
+}
