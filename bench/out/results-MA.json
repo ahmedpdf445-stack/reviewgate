@@ -1,0 +1,327 @@
+{
+  "corpus": {
+    "repos": [
+      "/home/sandbox/src/flask",
+      "/home/sandbox/src/requests",
+      "/home/sandbox/src/django"
+    ],
+    "clean": 240,
+    "mode": "minutes",
+    "defective": 200,
+    "total": 440
+  },
+  "detection": {
+    "clean": {
+      "n": 240,
+      "blocked": 0,
+      "review": 48,
+      "pass": 192,
+      "rules_fired": {
+        "RG010": 173,
+        "RG001": 37,
+        "RG023": 15,
+        "RG004": 14,
+        "RG019": 12,
+        "RG029": 11,
+        "RG018": 8,
+        "RG017": 7,
+        "RG028": 5,
+        "RG009": 4,
+        "RG015": 4,
+        "RG027": 3,
+        "RG014": 3,
+        "RG007": 2,
+        "RG016": 1
+      }
+    },
+    "defective": {
+      "n": 200,
+      "flagged": 133,
+      "blocked": 32,
+      "in_review_or_block": 110
+    },
+    "by_class": {
+      "boundary": {
+        "n": 18,
+        "flagged": 2,
+        "blocked": 0,
+        "review": 2,
+        "rules": {
+          "RG004": 2
+        }
+      },
+      "debug_residue": {
+        "n": 22,
+        "flagged": 22,
+        "blocked": 0,
+        "review": 0,
+        "rules": {
+          "RG015": 22
+        }
+      },
+      "hardcoded_secret": {
+        "n": 27,
+        "flagged": 27,
+        "blocked": 27,
+        "review": 27,
+        "rules": {
+          "RG005": 27
+        }
+      },
+      "logic_inversion": {
+        "n": 26,
+        "flagged": 1,
+        "blocked": 0,
+        "review": 0,
+        "rules": {
+          "RG001": 1
+        }
+      },
+      "missing_guard": {
+        "n": 24,
+        "flagged": 24,
+        "blocked": 0,
+        "review": 24,
+        "rules": {
+          "RG027": 24,
+          "RG011": 1
+        }
+      },
+      "silent_null": {
+        "n": 26,
+        "flagged": 0,
+        "blocked": 0,
+        "review": 0,
+        "rules": {}
+      },
+      "sql_injection": {
+        "n": 2,
+        "flagged": 2,
+        "blocked": 2,
+        "review": 2,
+        "rules": {
+          "RG006": 2
+        }
+      },
+      "swallowed_error": {
+        "n": 26,
+        "flagged": 26,
+        "blocked": 0,
+        "review": 26,
+        "rules": {
+          "RG007": 26
+        }
+      },
+      "test_weakening": {
+        "n": 26,
+        "flagged": 26,
+        "blocked": 0,
+        "review": 26,
+        "rules": {
+          "RG009": 26
+        }
+      },
+      "tls_bypass": {
+        "n": 2,
+        "flagged": 2,
+        "blocked": 2,
+        "review": 2,
+        "rules": {
+          "RG013": 2,
+          "RG018": 2
+        }
+      },
+      "unpinned_dependency": {
+        "n": 1,
+        "flagged": 1,
+        "blocked": 1,
+        "review": 1,
+        "rules": {
+          "RG001": 1,
+          "RG002": 1
+        }
+      }
+    }
+  },
+  "triage": {
+    "n": 440,
+    "total_defective": 200,
+    "permutations": 400,
+    "mode": "minutes",
+    "total_churn": 11974,
+    "budgets": {
+      "0.1": {
+        "budget_fraction": 0.1,
+        "fifo_mean_caught": 20.31,
+        "gate_mean_caught": 46,
+        "fifo_recall": 0.1015,
+        "gate_recall": 0.23,
+        "recall_lift_pp": 12.8,
+        "diff_mean": 25.69,
+        "diff_p05": 18,
+        "diff_p95": 33,
+        "fifo_precision": 0.4559,
+        "gate_precision": 0.902,
+        "mode": "minutes",
+        "fifo_mean_lines": 1148,
+        "gate_mean_lines": 204,
+        "fifo_mean_diffs": 44.5,
+        "gate_mean_diffs": 51,
+        "fifo_first_defect_rank_median": 2.0,
+        "gate_first_defect_rank_median": 1.0
+      },
+      "0.2": {
+        "budget_fraction": 0.2,
+        "fifo_mean_caught": 40.41,
+        "gate_mean_caught": 106,
+        "fifo_recall": 0.2021,
+        "gate_recall": 0.53,
+        "recall_lift_pp": 32.8,
+        "diff_mean": 65.58,
+        "diff_p05": 55,
+        "diff_p95": 75,
+        "fifo_precision": 0.4555,
+        "gate_precision": 0.955,
+        "mode": "minutes",
+        "fifo_mean_lines": 2341,
+        "gate_mean_lines": 311,
+        "fifo_mean_diffs": 88.7,
+        "gate_mean_diffs": 111,
+        "fifo_first_defect_rank_median": 2.0,
+        "gate_first_defect_rank_median": 1.0
+      },
+      "0.3": {
+        "budget_fraction": 0.3,
+        "fifo_mean_caught": 59.51,
+        "gate_mean_caught": 110,
+        "fifo_recall": 0.2976,
+        "gate_recall": 0.55,
+        "recall_lift_pp": 25.2,
+        "diff_mean": 50.49,
+        "diff_p05": 39,
+        "diff_p95": 62,
+        "fifo_precision": 0.4519,
+        "gate_precision": 0.8029,
+        "mode": "minutes",
+        "fifo_mean_lines": 3593,
+        "gate_mean_lines": 2055,
+        "fifo_mean_diffs": 131.7,
+        "gate_mean_diffs": 137,
+        "fifo_first_defect_rank_median": 2.0,
+        "gate_first_defect_rank_median": 1.0
+      }
+    }
+  },
+  "base_rate": {
+    "prevalence": 0.05,
+    "queue": 253,
+    "reviewed": 51,
+    "fifo_precision": 0.0523,
+    "gate_precision": 0.1386,
+    "draws": 60
+  },
+  "ablation": {
+    "full": {
+      "budget_fraction": 0.2,
+      "fifo_mean_caught": 48.2,
+      "gate_mean_caught": 110,
+      "fifo_recall": 0.241,
+      "gate_recall": 0.55,
+      "recall_lift_pp": 30.9,
+      "diff_mean": 61.8,
+      "diff_p05": 40,
+      "diff_p95": 82,
+      "fifo_precision": 0.4657,
+      "gate_precision": 0.7692,
+      "mode": "lines",
+      "fifo_mean_lines": 2395,
+      "gate_mean_lines": 2395,
+      "fifo_mean_diffs": 103.5,
+      "gate_mean_diffs": 143,
+      "fifo_first_defect_rank_median": 1.0,
+      "gate_first_defect_rank_median": 1.0
+    },
+    "without RG010 (no test-change signal)": {
+      "budget_fraction": 0.2,
+      "fifo_mean_caught": 48.2,
+      "gate_mean_caught": 110,
+      "fifo_recall": 0.241,
+      "gate_recall": 0.55,
+      "recall_lift_pp": 30.9,
+      "diff_mean": 61.8,
+      "diff_p05": 40,
+      "diff_p95": 82,
+      "fifo_precision": 0.4657,
+      "gate_precision": 0.7692,
+      "mode": "lines",
+      "fifo_mean_lines": 2395,
+      "gate_mean_lines": 2395,
+      "fifo_mean_diffs": 103.5,
+      "gate_mean_diffs": 143,
+      "fifo_first_defect_rank_median": 1.0,
+      "gate_first_defect_rank_median": 1.0
+    },
+    "ordering includes advisory rules": {
+      "budget_fraction": 0.2,
+      "fifo_mean_caught": 48.2,
+      "gate_mean_caught": 110,
+      "fifo_recall": 0.241,
+      "gate_recall": 0.55,
+      "recall_lift_pp": 30.9,
+      "diff_mean": 61.8,
+      "diff_p05": 40,
+      "diff_p95": 82,
+      "fifo_precision": 0.4657,
+      "gate_precision": 0.8029,
+      "mode": "lines",
+      "fifo_mean_lines": 2395,
+      "gate_mean_lines": 2395,
+      "fifo_mean_diffs": 103.5,
+      "gate_mean_diffs": 137,
+      "fifo_first_defect_rank_median": 1.0,
+      "gate_first_defect_rank_median": 1.0
+    },
+    "severity>=4 rules only": {
+      "budget_fraction": 0.2,
+      "fifo_mean_caught": 48.2,
+      "gate_mean_caught": 110,
+      "fifo_recall": 0.241,
+      "gate_recall": 0.55,
+      "recall_lift_pp": 30.9,
+      "diff_mean": 61.8,
+      "diff_p05": 40,
+      "diff_p95": 82,
+      "fifo_precision": 0.4657,
+      "gate_precision": 0.6832,
+      "mode": "lines",
+      "fifo_mean_lines": 2395,
+      "gate_mean_lines": 2395,
+      "fifo_mean_diffs": 103.5,
+      "gate_mean_diffs": 161,
+      "fifo_first_defect_rank_median": 1.0,
+      "gate_first_defect_rank_median": 1.0
+    }
+  },
+  "order_comparison": {
+    "fifo": {
+      "mean_caught": 49.62,
+      "recall": 0.2481
+    },
+    "v1": {
+      "mean_caught": 10,
+      "recall": 0.05
+    },
+    "v2": {
+      "mean_caught": 110,
+      "recall": 0.55
+    }
+  },
+  "timing": {
+    "diffs": 440,
+    "total_ms": 312.8,
+    "mean_ms": 0.71,
+    "median_ms": 0.17,
+    "p95_ms": 1.99,
+    "diffs_per_second": 1406.5
+  }
+}

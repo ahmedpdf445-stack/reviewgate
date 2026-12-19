@@ -1,0 +1,292 @@
+{
+  "corpus": {
+    "repos": [
+      "/home/sandbox/src/httpx"
+    ],
+    "clean": 120,
+    "mode": "lines",
+    "defective": 56,
+    "total": 176
+  },
+  "detection": {
+    "clean": {
+      "n": 120,
+      "blocked": 1,
+      "review": 22,
+      "pass": 97,
+      "rules_fired": {
+        "RG010": 58,
+        "RG001": 16,
+        "RG004": 9,
+        "RG019": 9,
+        "RG029": 8,
+        "RG014": 7,
+        "RG018": 5,
+        "RG017": 4,
+        "RG009": 3,
+        "RG023": 3,
+        "RG020": 2,
+        "RG027": 2,
+        "RG028": 2,
+        "RG007": 1,
+        "RG008": 1
+      }
+    },
+    "defective": {
+      "n": 56,
+      "flagged": 35,
+      "blocked": 11,
+      "in_review_or_block": 35
+    },
+    "by_class": {
+      "boundary": {
+        "n": 1,
+        "flagged": 0,
+        "blocked": 0,
+        "review": 0,
+        "rules": {}
+      },
+      "hardcoded_secret": {
+        "n": 10,
+        "flagged": 10,
+        "blocked": 10,
+        "review": 10,
+        "rules": {
+          "RG005": 10
+        }
+      },
+      "logic_inversion": {
+        "n": 10,
+        "flagged": 0,
+        "blocked": 0,
+        "review": 0,
+        "rules": {}
+      },
+      "missing_guard": {
+        "n": 4,
+        "flagged": 4,
+        "blocked": 0,
+        "review": 4,
+        "rules": {
+          "RG027": 4
+        }
+      },
+      "silent_null": {
+        "n": 10,
+        "flagged": 0,
+        "blocked": 0,
+        "review": 0,
+        "rules": {}
+      },
+      "swallowed_error": {
+        "n": 10,
+        "flagged": 10,
+        "blocked": 0,
+        "review": 10,
+        "rules": {
+          "RG007": 10
+        }
+      },
+      "test_weakening": {
+        "n": 10,
+        "flagged": 10,
+        "blocked": 0,
+        "review": 10,
+        "rules": {
+          "RG009": 10
+        }
+      },
+      "unpinned_dependency": {
+        "n": 1,
+        "flagged": 1,
+        "blocked": 1,
+        "review": 1,
+        "rules": {
+          "RG001": 1,
+          "RG002": 1
+        }
+      }
+    }
+  },
+  "triage": {
+    "n": 176,
+    "total_defective": 56,
+    "permutations": 400,
+    "mode": "lines",
+    "total_churn": 6380,
+    "budgets": {
+      "0.1": {
+        "budget_fraction": 0.1,
+        "fifo_mean_caught": 11.19,
+        "gate_mean_caught": 35,
+        "fifo_recall": 0.1998,
+        "gate_recall": 0.625,
+        "recall_lift_pp": 42.5,
+        "diff_mean": 23.81,
+        "diff_p05": 16,
+        "diff_p95": 31,
+        "fifo_precision": 0.3954,
+        "gate_precision": 0.7609,
+        "mode": "lines",
+        "fifo_mean_lines": 638,
+        "gate_mean_lines": 638,
+        "fifo_mean_diffs": 28.3,
+        "gate_mean_diffs": 46,
+        "fifo_first_defect_rank_median": 2.0,
+        "gate_first_defect_rank_median": 1.0
+      },
+      "0.2": {
+        "budget_fraction": 0.2,
+        "fifo_mean_caught": 16.56,
+        "gate_mean_caught": 35,
+        "fifo_recall": 0.2958,
+        "gate_recall": 0.625,
+        "recall_lift_pp": 32.9,
+        "diff_mean": 18.44,
+        "diff_p05": 9,
+        "diff_p95": 27,
+        "fifo_precision": 0.3664,
+        "gate_precision": 0.7292,
+        "mode": "lines",
+        "fifo_mean_lines": 1276,
+        "gate_mean_lines": 1276,
+        "fifo_mean_diffs": 45.2,
+        "gate_mean_diffs": 48,
+        "fifo_first_defect_rank_median": 2.0,
+        "gate_first_defect_rank_median": 1.0
+      },
+      "0.3": {
+        "budget_fraction": 0.3,
+        "fifo_mean_caught": 22.34,
+        "gate_mean_caught": 35,
+        "fifo_recall": 0.3989,
+        "gate_recall": 0.625,
+        "recall_lift_pp": 22.6,
+        "diff_mean": 12.66,
+        "diff_p05": 3,
+        "diff_p95": 22,
+        "fifo_precision": 0.3551,
+        "gate_precision": 0.6731,
+        "mode": "lines",
+        "fifo_mean_lines": 1914,
+        "gate_mean_lines": 1914,
+        "fifo_mean_diffs": 62.9,
+        "gate_mean_diffs": 52,
+        "fifo_first_defect_rank_median": 2.0,
+        "gate_first_defect_rank_median": 1.0
+      }
+    }
+  },
+  "base_rate": {
+    "prevalence": 0.05,
+    "queue": 126,
+    "reviewed": 25,
+    "fifo_precision": 0.0567,
+    "gate_precision": 0.1573,
+    "draws": 60
+  },
+  "ablation": {
+    "full": {
+      "budget_fraction": 0.2,
+      "fifo_mean_caught": 16.36,
+      "gate_mean_caught": 35,
+      "fifo_recall": 0.2921,
+      "gate_recall": 0.625,
+      "recall_lift_pp": 33.3,
+      "diff_mean": 18.64,
+      "diff_p05": 10,
+      "diff_p95": 26,
+      "fifo_precision": 0.3604,
+      "gate_precision": 0.7292,
+      "mode": "lines",
+      "fifo_mean_lines": 1276,
+      "gate_mean_lines": 1276,
+      "fifo_mean_diffs": 45.4,
+      "gate_mean_diffs": 48,
+      "fifo_first_defect_rank_median": 3.0,
+      "gate_first_defect_rank_median": 1.0
+    },
+    "without RG010 (no test-change signal)": {
+      "budget_fraction": 0.2,
+      "fifo_mean_caught": 16.36,
+      "gate_mean_caught": 35,
+      "fifo_recall": 0.2921,
+      "gate_recall": 0.625,
+      "recall_lift_pp": 33.3,
+      "diff_mean": 18.64,
+      "diff_p05": 10,
+      "diff_p95": 26,
+      "fifo_precision": 0.3604,
+      "gate_precision": 0.7292,
+      "mode": "lines",
+      "fifo_mean_lines": 1276,
+      "gate_mean_lines": 1276,
+      "fifo_mean_diffs": 45.4,
+      "gate_mean_diffs": 48,
+      "fifo_first_defect_rank_median": 3.0,
+      "gate_first_defect_rank_median": 1.0
+    },
+    "ordering includes advisory rules": {
+      "budget_fraction": 0.2,
+      "fifo_mean_caught": 16.36,
+      "gate_mean_caught": 35,
+      "fifo_recall": 0.2921,
+      "gate_recall": 0.625,
+      "recall_lift_pp": 33.3,
+      "diff_mean": 18.64,
+      "diff_p05": 10,
+      "diff_p95": 26,
+      "fifo_precision": 0.3604,
+      "gate_precision": 0.7,
+      "mode": "lines",
+      "fifo_mean_lines": 1276,
+      "gate_mean_lines": 1276,
+      "fifo_mean_diffs": 45.4,
+      "gate_mean_diffs": 50,
+      "fifo_first_defect_rank_median": 3.0,
+      "gate_first_defect_rank_median": 1.0
+    },
+    "severity>=4 rules only": {
+      "budget_fraction": 0.2,
+      "fifo_mean_caught": 16.36,
+      "gate_mean_caught": 35,
+      "fifo_recall": 0.2921,
+      "gate_recall": 0.625,
+      "recall_lift_pp": 33.3,
+      "diff_mean": 18.64,
+      "diff_p05": 10,
+      "diff_p95": 26,
+      "fifo_precision": 0.3604,
+      "gate_precision": 0.7292,
+      "mode": "lines",
+      "fifo_mean_lines": 1276,
+      "gate_mean_lines": 1276,
+      "fifo_mean_diffs": 45.4,
+      "gate_mean_diffs": 48,
+      "fifo_first_defect_rank_median": 3.0,
+      "gate_first_defect_rank_median": 1.0
+    }
+  },
+  "order_comparison": {
+    "fifo": {
+      "mean_caught": 16.55,
+      "recall": 0.2955
+    },
+    "v1": {
+      "mean_caught": 4,
+      "recall": 0.0714
+    },
+    "v2": {
+      "mean_caught": 35,
+      "recall": 0.625
+    }
+  },
+  "timing": {
+    "diffs": 176,
+    "total_ms": 129.6,
+    "mean_ms": 0.74,
+    "median_ms": 0.32,
+    "p95_ms": 3.19,
+    "diffs_per_second": 1358.3
+  }
+}

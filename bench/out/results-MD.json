@@ -1,0 +1,286 @@
+{
+  "corpus": {
+    "repos": [
+      "/home/sandbox/src/click"
+    ],
+    "clean": 120,
+    "mode": "minutes",
+    "defective": 69,
+    "total": 189
+  },
+  "detection": {
+    "clean": {
+      "n": 120,
+      "blocked": 0,
+      "review": 22,
+      "pass": 98,
+      "rules_fired": {
+        "RG010": 39,
+        "RG019": 12,
+        "RG009": 11,
+        "RG029": 9,
+        "RG017": 7,
+        "RG027": 6,
+        "RG015": 5,
+        "RG028": 4,
+        "RG001": 3,
+        "RG018": 1
+      }
+    },
+    "defective": {
+      "n": 69,
+      "flagged": 43,
+      "blocked": 10,
+      "in_review_or_block": 40
+    },
+    "by_class": {
+      "boundary": {
+        "n": 6,
+        "flagged": 0,
+        "blocked": 0,
+        "review": 0,
+        "rules": {}
+      },
+      "debug_residue": {
+        "n": 3,
+        "flagged": 3,
+        "blocked": 0,
+        "review": 0,
+        "rules": {
+          "RG015": 3
+        }
+      },
+      "hardcoded_secret": {
+        "n": 10,
+        "flagged": 10,
+        "blocked": 10,
+        "review": 10,
+        "rules": {
+          "RG005": 10
+        }
+      },
+      "logic_inversion": {
+        "n": 10,
+        "flagged": 0,
+        "blocked": 0,
+        "review": 0,
+        "rules": {}
+      },
+      "missing_guard": {
+        "n": 10,
+        "flagged": 10,
+        "blocked": 0,
+        "review": 10,
+        "rules": {
+          "RG027": 10
+        }
+      },
+      "silent_null": {
+        "n": 10,
+        "flagged": 0,
+        "blocked": 0,
+        "review": 0,
+        "rules": {}
+      },
+      "swallowed_error": {
+        "n": 10,
+        "flagged": 10,
+        "blocked": 0,
+        "review": 10,
+        "rules": {
+          "RG007": 10
+        }
+      },
+      "test_weakening": {
+        "n": 10,
+        "flagged": 10,
+        "blocked": 0,
+        "review": 10,
+        "rules": {
+          "RG009": 10
+        }
+      }
+    }
+  },
+  "triage": {
+    "n": 189,
+    "total_defective": 69,
+    "permutations": 400,
+    "mode": "minutes",
+    "total_churn": 17923,
+    "budgets": {
+      "0.1": {
+        "budget_fraction": 0.1,
+        "fifo_mean_caught": 7.7,
+        "gate_mean_caught": 36,
+        "fifo_recall": 0.1115,
+        "gate_recall": 0.5217,
+        "recall_lift_pp": 41.0,
+        "diff_mean": 28.3,
+        "diff_p05": 23,
+        "diff_p95": 32,
+        "fifo_precision": 0.384,
+        "gate_precision": 0.973,
+        "mode": "minutes",
+        "fifo_mean_lines": 1687,
+        "gate_mean_lines": 110,
+        "fifo_mean_diffs": 20.0,
+        "gate_mean_diffs": 37,
+        "fifo_first_defect_rank_median": 2.0,
+        "gate_first_defect_rank_median": 1.0
+      },
+      "0.2": {
+        "budget_fraction": 0.2,
+        "fifo_mean_caught": 14.6,
+        "gate_mean_caught": 40,
+        "fifo_recall": 0.2116,
+        "gate_recall": 0.5797,
+        "recall_lift_pp": 36.8,
+        "diff_mean": 25.4,
+        "diff_p05": 19,
+        "diff_p95": 31,
+        "fifo_precision": 0.376,
+        "gate_precision": 0.7692,
+        "mode": "minutes",
+        "fifo_mean_lines": 3488,
+        "gate_mean_lines": 2259,
+        "fifo_mean_diffs": 38.8,
+        "gate_mean_diffs": 52,
+        "fifo_first_defect_rank_median": 2.0,
+        "gate_first_defect_rank_median": 1.0
+      },
+      "0.3": {
+        "budget_fraction": 0.3,
+        "fifo_mean_caught": 21.53,
+        "gate_mean_caught": 40,
+        "fifo_recall": 0.3121,
+        "gate_recall": 0.5797,
+        "recall_lift_pp": 26.8,
+        "diff_mean": 18.47,
+        "diff_p05": 10,
+        "diff_p95": 25,
+        "fifo_precision": 0.3719,
+        "gate_precision": 0.678,
+        "mode": "minutes",
+        "fifo_mean_lines": 5270,
+        "gate_mean_lines": 4944,
+        "fifo_mean_diffs": 57.9,
+        "gate_mean_diffs": 59,
+        "fifo_first_defect_rank_median": 2.0,
+        "gate_first_defect_rank_median": 1.0
+      }
+    }
+  },
+  "base_rate": {
+    "prevalence": 0.05,
+    "queue": 126,
+    "reviewed": 25,
+    "fifo_precision": 0.0473,
+    "gate_precision": 0.1353,
+    "draws": 60
+  },
+  "ablation": {
+    "full": {
+      "budget_fraction": 0.2,
+      "fifo_mean_caught": 23.43,
+      "gate_mean_caught": 43,
+      "fifo_recall": 0.3395,
+      "gate_recall": 0.6232,
+      "recall_lift_pp": 28.4,
+      "diff_mean": 19.57,
+      "diff_p05": 7,
+      "diff_p95": 32,
+      "fifo_precision": 0.4527,
+      "gate_precision": 0.6935,
+      "mode": "lines",
+      "fifo_mean_lines": 3585,
+      "gate_mean_lines": 3585,
+      "fifo_mean_diffs": 51.8,
+      "gate_mean_diffs": 62,
+      "fifo_first_defect_rank_median": 2.0,
+      "gate_first_defect_rank_median": 1.0
+    },
+    "without RG010 (no test-change signal)": {
+      "budget_fraction": 0.2,
+      "fifo_mean_caught": 23.43,
+      "gate_mean_caught": 43,
+      "fifo_recall": 0.3395,
+      "gate_recall": 0.6232,
+      "recall_lift_pp": 28.4,
+      "diff_mean": 19.57,
+      "diff_p05": 7,
+      "diff_p95": 32,
+      "fifo_precision": 0.4527,
+      "gate_precision": 0.6935,
+      "mode": "lines",
+      "fifo_mean_lines": 3585,
+      "gate_mean_lines": 3585,
+      "fifo_mean_diffs": 51.8,
+      "gate_mean_diffs": 62,
+      "fifo_first_defect_rank_median": 2.0,
+      "gate_first_defect_rank_median": 1.0
+    },
+    "ordering includes advisory rules": {
+      "budget_fraction": 0.2,
+      "fifo_mean_caught": 23.43,
+      "gate_mean_caught": 53,
+      "fifo_recall": 0.3395,
+      "gate_recall": 0.7681,
+      "recall_lift_pp": 42.9,
+      "diff_mean": 29.57,
+      "diff_p05": 17,
+      "diff_p95": 42,
+      "fifo_precision": 0.4527,
+      "gate_precision": 0.7361,
+      "mode": "lines",
+      "fifo_mean_lines": 3585,
+      "gate_mean_lines": 3585,
+      "fifo_mean_diffs": 51.8,
+      "gate_mean_diffs": 72,
+      "fifo_first_defect_rank_median": 2.0,
+      "gate_first_defect_rank_median": 1.0
+    },
+    "severity>=4 rules only": {
+      "budget_fraction": 0.2,
+      "fifo_mean_caught": 23.43,
+      "gate_mean_caught": 41,
+      "fifo_recall": 0.3395,
+      "gate_recall": 0.5942,
+      "recall_lift_pp": 25.5,
+      "diff_mean": 17.57,
+      "diff_p05": 5,
+      "diff_p95": 30,
+      "fifo_precision": 0.4527,
+      "gate_precision": 0.6833,
+      "mode": "lines",
+      "fifo_mean_lines": 3585,
+      "gate_mean_lines": 3585,
+      "fifo_mean_diffs": 51.8,
+      "gate_mean_diffs": 60,
+      "fifo_first_defect_rank_median": 2.0,
+      "gate_first_defect_rank_median": 1.0
+    }
+  },
+  "order_comparison": {
+    "fifo": {
+      "mean_caught": 23.88,
+      "recall": 0.346
+    },
+    "v1": {
+      "mean_caught": 16,
+      "recall": 0.2319
+    },
+    "v2": {
+      "mean_caught": 41,
+      "recall": 0.5942
+    }
+  },
+  "timing": {
+    "diffs": 189,
+    "total_ms": 312.7,
+    "mean_ms": 1.65,
+    "median_ms": 0.68,
+    "p95_ms": 7.26,
+    "diffs_per_second": 604.4
+  }
+}
