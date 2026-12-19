@@ -89,7 +89,7 @@ False blocks on real merged commits: **0 of 240** (A), **1 of 120** (B),
 **0 of 120** (C), **0 of 120** (D). The one in B is a real test-file deletion
 and is walked through in the case study.
 
-Classifier throughput: 0.49 ms per diff on average, 1.56 ms at p95, about 2,000
+Classifier throughput: 0.72 ms per diff mean, 2.04 ms p95, 1,387 diffs/second (single core, corpus A). Timings are machine-dependent; the accuracy figures are not.
 diffs per second on one core.
 
 ## What it does not claim
@@ -133,7 +133,12 @@ exit non-zero turns the gate into a wall and people route around walls.
 
 ## Reproduce
 
+The 998 benchmark diffs are kept in `bench/corpus-queues.tar.gz` to make the
+repository upload practical. From the repository root, restore the four queue
+directories, then run the tests and benchmark:
+
 ```bash
+tar -xzf bench/corpus-queues.tar.gz
 bash run_all.sh          # tests, harness on four corpora, tables; about 15 s
 ```
 
