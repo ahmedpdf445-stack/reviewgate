@@ -1,0 +1,11 @@
+diff --git a/docs/usage.md b/docs/usage.md
+index 1111111..2222222 100644
+--- a/docs/usage.md
++++ b/docs/usage.md
+@@ -4,3 +4,7 @@ Install with pip.
+ ## Usage
+ Run the command.
++
++## Review budgets
++
++`reviewgate triage` orders a queue; it does not review code.
